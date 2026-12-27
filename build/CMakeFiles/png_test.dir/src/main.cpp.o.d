@@ -152,4 +152,44 @@ CMakeFiles/png_test.dir/src/main.cpp.o: \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/asm-generic/errno-base.h \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/functional_hash.h \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/hash_bytes.h \
- /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_string.tcc
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_string.tcc \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/cstring \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/vector \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_construct.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ext/alloc_traits.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/alloc_traits.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/ptr_traits.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_uninitialized.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_vector.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_bvector.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/vector.tcc \
+ /home/lisai/workspace/chinese_chess/log/log.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ctime \
+ /home/lisai/workspace/chinese_chess/src/Game.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/map \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_tree.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_map.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/tuple \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/utility \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_relops.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/array \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/stdexcept \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/uses_allocator.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_multimap.h \
+ /home/lisai/workspace/chinese_chess/chess/ChessBase.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/atomic \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/atomic_base.h \
+ /usr/local/arm/arm-2014.05/lib/gcc/arm-none-linux-gnueabi/4.8.3/include/stdbool.h \
+ /home/lisai/workspace/chinese_chess/common/Common.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/memory \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_tempbuf.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_raw_storage_iter.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/typeinfo \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ext/concurrence.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/functional \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/unique_ptr.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/shared_ptr.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/shared_ptr_base.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/backward/auto_ptr.h \
+ /home/lisai/workspace/chinese_chess/page/Page.h \
+ /home/lisai/workspace/chinese_chess/image/ImageBase.h

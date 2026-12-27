@@ -14,21 +14,28 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 include_directories(${PROJECT_SOURCE_DIR}/image/libpng/include)
 include_directories(${PROJECT_SOURCE_DIR}/image/zlib/include)
 include_directories(${PROJECT_SOURCE_DIR}/image/)
+include_directories(${PROJECT_SOURCE_DIR}/log/)
+include_directories(${PROJECT_SOURCE_DIR}/chess/)
+include_directories(${PROJECT_SOURCE_DIR}/common/)
+include_directories(${PROJECT_SOURCE_DIR}/page/)
 
 # 递归收集 src 目录下所有 .cpp 文件
 file(GLOB_RECURSE MY_SOURCES CONFIGURE_DEPENDS
     "${CMAKE_CURRENT_SOURCE_DIR}/src/*.cpp"
     "${CMAKE_CURRENT_SOURCE_DIR}/image/*.cpp"
+    "${CMAKE_CURRENT_SOURCE_DIR}/log/*.cpp"
+    "${CMAKE_CURRENT_SOURCE_DIR}/chess/*.cpp"
+    "${CMAKE_CURRENT_SOURCE_DIR}/page/*.cpp"
 )
 
 # 生成可执行文件
-add_executable(png_test ${MY_SOURCES})
+add_executable(chinese_chess ${MY_SOURCES})
 
-target_link_libraries(png_test PRIVATE ${PROJECT_SOURCE_DIR}/image/zlib/lib/libz.so)
-target_link_libraries(png_test PRIVATE ${PROJECT_SOURCE_DIR}/image/libpng/lib/libpng.so)
+target_link_libraries(chinese_chess PRIVATE ${PROJECT_SOURCE_DIR}/image/zlib/lib/libz.so)
+target_link_libraries(chinese_chess PRIVATE ${PROJECT_SOURCE_DIR}/image/libpng/lib/libpng.so)
 
 set(CMAKE_INSTALL_PREFIX ${PROJECT_SOURCE_DIR})
-install(TARGETS png_test RUNTIME DESTINATION out/bin)
+install(TARGETS chinese_chess RUNTIME DESTINATION out/bin)
 install(FILES
     ${PROJECT_SOURCE_DIR}/image/libpng/lib/libpng.so
     ${PROJECT_SOURCE_DIR}/image/zlib/lib/libz.so

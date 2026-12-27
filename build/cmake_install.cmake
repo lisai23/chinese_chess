@@ -43,21 +43,21 @@ if(NOT DEFINED CMAKE_OBJDUMP)
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
-  if(EXISTS "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/out/bin/png_test" AND
-     NOT IS_SYMLINK "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/out/bin/png_test")
+  if(EXISTS "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/out/bin/chinese_chess" AND
+     NOT IS_SYMLINK "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/out/bin/chinese_chess")
     file(RPATH_CHECK
-         FILE "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/out/bin/png_test"
+         FILE "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/out/bin/chinese_chess"
          RPATH "")
   endif()
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/out/bin" TYPE EXECUTABLE FILES "/home/lisai/workspace/chinese_chess/build/png_test")
-  if(EXISTS "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/out/bin/png_test" AND
-     NOT IS_SYMLINK "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/out/bin/png_test")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/out/bin" TYPE EXECUTABLE FILES "/home/lisai/workspace/chinese_chess/build/chinese_chess")
+  if(EXISTS "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/out/bin/chinese_chess" AND
+     NOT IS_SYMLINK "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/out/bin/chinese_chess")
     file(RPATH_CHANGE
-         FILE "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/out/bin/png_test"
+         FILE "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/out/bin/chinese_chess"
          OLD_RPATH "/home/lisai/workspace/chinese_chess/image/zlib/lib:/home/lisai/workspace/chinese_chess/image/libpng/lib:"
          NEW_RPATH "")
     if(CMAKE_INSTALL_DO_STRIP)
-      execute_process(COMMAND "/usr/local/arm/arm-2014.05/bin/arm-none-linux-gnueabi-strip" "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/out/bin/png_test")
+      execute_process(COMMAND "/usr/local/arm/arm-2014.05/bin/arm-none-linux-gnueabi-strip" "$ENV{DESTDIR}${CMAKE_INSTALL_PREFIX}/out/bin/chinese_chess")
     endif()
   endif()
 endif()

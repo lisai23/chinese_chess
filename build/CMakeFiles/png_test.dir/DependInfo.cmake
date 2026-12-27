@@ -8,8 +8,13 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "/home/lisai/workspace/chinese_chess/chess/ChessBoard.cpp" "CMakeFiles/png_test.dir/chess/ChessBoard.cpp.o" "gcc" "CMakeFiles/png_test.dir/chess/ChessBoard.cpp.o.d"
+  "/home/lisai/workspace/chinese_chess/chess/Piece.cpp" "CMakeFiles/png_test.dir/chess/Piece.cpp.o" "gcc" "CMakeFiles/png_test.dir/chess/Piece.cpp.o.d"
   "/home/lisai/workspace/chinese_chess/image/ImageBMP.cpp" "CMakeFiles/png_test.dir/image/ImageBMP.cpp.o" "gcc" "CMakeFiles/png_test.dir/image/ImageBMP.cpp.o.d"
   "/home/lisai/workspace/chinese_chess/image/ImagePNG.cpp" "CMakeFiles/png_test.dir/image/ImagePNG.cpp.o" "gcc" "CMakeFiles/png_test.dir/image/ImagePNG.cpp.o.d"
+  "/home/lisai/workspace/chinese_chess/log/log.cpp" "CMakeFiles/png_test.dir/log/log.cpp.o" "gcc" "CMakeFiles/png_test.dir/log/log.cpp.o.d"
+  "/home/lisai/workspace/chinese_chess/page/Page.cpp" "CMakeFiles/png_test.dir/page/Page.cpp.o" "gcc" "CMakeFiles/png_test.dir/page/Page.cpp.o.d"
+  "/home/lisai/workspace/chinese_chess/src/Game.cpp" "CMakeFiles/png_test.dir/src/Game.cpp.o" "gcc" "CMakeFiles/png_test.dir/src/Game.cpp.o.d"
   "/home/lisai/workspace/chinese_chess/src/main.cpp" "CMakeFiles/png_test.dir/src/main.cpp.o" "gcc" "CMakeFiles/png_test.dir/src/main.cpp.o.d"
   )
 

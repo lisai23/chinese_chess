@@ -42,5 +42,5 @@ set(CMAKE_MAKEFILE_PRODUCTS
 
 # Dependency information for all targets:
 set(CMAKE_DEPEND_INFO_FILES
-  "CMakeFiles/png_test.dir/DependInfo.cmake"
+  "CMakeFiles/chinese_chess.dir/DependInfo.cmake"
   )

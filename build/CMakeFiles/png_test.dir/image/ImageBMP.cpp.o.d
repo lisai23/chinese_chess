@@ -118,4 +118,17 @@ CMakeFiles/png_test.dir/image/ImageBMP.cpp.o: \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/linux/limits.h \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/posix2_lim.h \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/xopen_lim.h \
- /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/setjmp.h
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/setjmp.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/cstring \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/string.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/vector \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_construct.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ext/alloc_traits.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/alloc_traits.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/ptr_traits.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_uninitialized.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_vector.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_bvector.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/vector.tcc \
+ /home/lisai/workspace/chinese_chess/log/log.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ctime

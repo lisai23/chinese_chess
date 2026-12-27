@@ -5,10 +5,10 @@
 class ImagePNG : public ImageBase
 {
 public:
-    ImagePNG(std::string path = 0);
+    ImagePNG();
     ~ImagePNG();
 
-    bool LoadImage(std::string path) override;
+    bool LoadImage(std::string &path) override;
 
     bool DrawImage(struct fb_var_screeninfo *vinfo,
                       struct fb_fix_screeninfo *finfo,

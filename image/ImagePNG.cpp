@@ -8,22 +8,18 @@
 #include <linux/fb.h>
 #include "ImagePNG.h"
 
-ImagePNG::ImagePNG(std::string path)
+ImagePNG::ImagePNG()
 {
-    if (0 != path.length())
-    {
-        LoadImage(path);
-    }
 }
 
 ImagePNG::~ImagePNG()
 {
 }
 
-bool ImagePNG::LoadImage(std::string path)
+bool ImagePNG::LoadImage(std::string &path)
 {
     FILE *fp = fopen(path.c_str(), "rb");
-    if (!fp) { perror("fopen png"); return false; }
+    if (!fp) { Debug_log("fopen png error: %s", path.c_str()); return false; }
 
     png_structp png = png_create_read_struct(PNG_LIBPNG_VER_STRING, NULL, NULL, NULL);
     if (!png) { fclose(fp); return false; }
@@ -34,7 +30,7 @@ bool ImagePNG::LoadImage(std::string path)
     if (setjmp(png_jmpbuf(png))) {
         png_destroy_read_struct(&png, &info, NULL);
         fclose(fp);
-        fprintf(stderr, "PNG decode error\n");
+        Debug_log("PNG decode error\n");
         return false;
     }
 

@@ -8,7 +8,7 @@ ImageBMP::~ImageBMP()
 {
 }
 
-bool ImageBMP::LoadImage(std::string path)
+bool ImageBMP::LoadImage(std::string &path)
 {
     return true;
 }

@@ -8,7 +8,7 @@ public:
     ImageBMP(/* args */);
     ~ImageBMP();
 
-    bool LoadImage(std::string path) override;
+    bool LoadImage(std::string &path) override;
     bool DrawImage() override;
 
 private:
