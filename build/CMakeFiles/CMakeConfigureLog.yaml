@@ -1,0 +1,291 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineSystem.cmake:233 (message)"
+      - "CMakeLists.txt:7 (project)"
+    message: |
+      The system is: Linux - 7.0.0-44-generic - x86_64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:7 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /usr/local/arm/arm-2014.05/bin/arm-none-linux-gnueabi-g++ 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+      
+      The CXX compiler identification is GNU, found in:
+        /home/lisai/workspace/chinese_chess/build/CMakeFiles/3.28.3/CompilerIdCXX/a.out
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:57 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:7 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "/home/lisai/workspace/chinese_chess/build/CMakeFiles/CMakeScratch/TryCompile-AEFs73"
+      binary: "/home/lisai/workspace/chinese_chess/build/CMakeFiles/CMakeScratch/TryCompile-AEFs73"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/lisai/workspace/chinese_chess/build/CMakeFiles/CMakeScratch/TryCompile-AEFs73'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_c71bb/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_c71bb.dir/build.make CMakeFiles/cmTC_c71bb.dir/build
+        gmake[1]: Entering directory '/home/lisai/workspace/chinese_chess/build/CMakeFiles/CMakeScratch/TryCompile-AEFs73'
+        Building CXX object CMakeFiles/cmTC_c71bb.dir/CMakeCXXCompilerABI.cpp.o
+        /usr/local/arm/arm-2014.05/bin/arm-none-linux-gnueabi-g++   -v -o CMakeFiles/cmTC_c71bb.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp
+        Using built-in specs.
+        COLLECT_GCC=/usr/local/arm/arm-2014.05/bin/arm-none-linux-gnueabi-g++
+        Target: arm-none-linux-gnueabi
+        Configured with: /scratch/maciej/arm-linux-2014.05-rel/src/gcc-4.8-2014.05/configure --build=i686-pc-linux-gnu --host=i686-pc-linux-gnu --target=arm-none-linux-gnueabi --enable-threads --disable-libmudflap --disable-libssp --disable-libstdcxx-pch --enable-extra-sgxxlite-multilibs --with-arch=armv5te --with-gnu-as --with-gnu-ld --with-specs='%{save-temps: -fverbose-asm} %{funwind-tables|fno-unwind-tables|mabi=*|ffreestanding|nostdlib:;:-funwind-tables} -D__CS_SOURCERYGXX_MAJ__=2014 -D__CS_SOURCERYGXX_MIN__=5 -D__CS_SOURCERYGXX_REV__=29' --enable-languages=c,c++ --enable-shared --enable-lto --enable-symvers=gnu --enable-__cxa_atexit --with-pkgversion='Sourcery CodeBench Lite 2014.05-29' --with-bugurl=https://sourcery.mentor.com/GNUToolchain/ --disable-nls --prefix=/opt/codesourcery --with-sysroot=/opt/codesourcery/arm-none-linux-gnueabi/libc --with-build-sysroot=/scratch/maciej/arm-linux-2014.05-rel/install/opt/codesourcery/arm-none-linux-gnueabi/libc --with-gmp=/scratch/maciej/arm-linux-2014.05-rel/obj/pkg-2014.05-29-arm-none-linux-gnueabi/arm-2014.05-29-arm-none-linux-gnueabi.extras/host-libs-i686-pc-linux-gnu/usr --with-mpfr=/scratch/maciej/arm-linux-2014.05-rel/obj/pkg-2014.05-29-arm-none-linux-gnueabi/arm-2014.05-29-arm-none-linux-gnueabi.extras/host-libs-i686-pc-linux-gnu/usr --with-mpc=/scratch/maciej/arm-linux-2014.05-rel/obj/pkg-2014.05-29-arm-none-linux-gnueabi/arm-2014.05-29-arm-none-linux-gnueabi.extras/host-libs-i686-pc-linux-gnu/usr --with-isl=/scratch/maciej/arm-linux-2014.05-rel/obj/pkg-2014.05-29-arm-none-linux-gnueabi/arm-2014.05-29-arm-none-linux-gnueabi.extras/host-libs-i686-pc-linux-gnu/usr --with-cloog=/scratch/maciej/arm-linux-2014.05-rel/obj/pkg-2014.05-29-arm-none-linux-gnueabi/arm-2014.05-29-arm-none-linux-gnueabi.extras/host-libs-i686-pc-linux-gnu/usr --disable-libgomp --disable-libitm --enable-libatomic --disable-libssp --enable-poison-system-directories --with-build-time-tools=/scratch/maciej/arm-linux-2014.05-rel/install/opt/codesourcery/arm-none-linux-gnueabi/bin --with-build-time-tools=/scratch/maciej/arm-linux-2014.05-rel/install/opt/codesourcery/arm-none-linux-gnueabi/bin SED=sed
+        Thread model: posix
+        gcc version 4.8.3 20140320 (prerelease) (Sourcery CodeBench Lite 2014.05-29) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_c71bb.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-march=armv5te' '-mtls-dialect=gnu' '-funwind-tables' '-D' '__CS_SOURCERYGXX_MAJ__=2014' '-D' '__CS_SOURCERYGXX_MIN__=5' '-D' '__CS_SOURCERYGXX_REV__=29'
+         /usr/local/arm/arm-2014.05/bin/../libexec/gcc/arm-none-linux-gnueabi/4.8.3/cc1plus -quiet -v -iprefix /usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/ -isysroot /usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc -D_GNU_SOURCE -D __CS_SOURCERYGXX_MAJ__=2014 -D __CS_SOURCERYGXX_MIN__=5 -D __CS_SOURCERYGXX_REV__=29 /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpbase CMakeCXXCompilerABI.cpp -march=armv5te -mtls-dialect=gnu -auxbase-strip CMakeFiles/cmTC_c71bb.dir/CMakeCXXCompilerABI.cpp.o -version -funwind-tables -o /tmp/ccXmWZME.s
+        GNU C++ (Sourcery CodeBench Lite 2014.05-29) version 4.8.3 20140320 (prerelease) (arm-none-linux-gnueabi)
+        	compiled by GNU C version 4.7.2, GMP version 5.0.5, MPFR version 3.1.1-p2, MPC version 1.0.1
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring duplicate directory "/usr/local/arm/arm-2014.05/bin/../lib/gcc/../../lib/gcc/arm-none-linux-gnueabi/4.8.3/../../../../arm-none-linux-gnueabi/include/c++/4.8.3"
+        ignoring duplicate directory "/usr/local/arm/arm-2014.05/bin/../lib/gcc/../../lib/gcc/arm-none-linux-gnueabi/4.8.3/../../../../arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi"
+        ignoring duplicate directory "/usr/local/arm/arm-2014.05/bin/../lib/gcc/../../lib/gcc/arm-none-linux-gnueabi/4.8.3/../../../../arm-none-linux-gnueabi/include/c++/4.8.3/backward"
+        ignoring duplicate directory "/usr/local/arm/arm-2014.05/bin/../lib/gcc/../../lib/gcc/arm-none-linux-gnueabi/4.8.3/include"
+        ignoring nonexistent directory "/usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc/usr/local/include"
+        ignoring duplicate directory "/usr/local/arm/arm-2014.05/bin/../lib/gcc/../../lib/gcc/arm-none-linux-gnueabi/4.8.3/include-fixed"
+        ignoring duplicate directory "/usr/local/arm/arm-2014.05/bin/../lib/gcc/../../lib/gcc/arm-none-linux-gnueabi/4.8.3/../../../../arm-none-linux-gnueabi/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/../../../../arm-none-linux-gnueabi/include/c++/4.8.3
+         /usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/../../../../arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi
+         /usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/../../../../arm-none-linux-gnueabi/include/c++/4.8.3/backward
+         /usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/include
+         /usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/include-fixed
+         /usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/../../../../arm-none-linux-gnueabi/include
+         /usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc/usr/include
+        End of search list.
+        GNU C++ (Sourcery CodeBench Lite 2014.05-29) version 4.8.3 20140320 (prerelease) (arm-none-linux-gnueabi)
+        	compiled by GNU C version 4.7.2, GMP version 5.0.5, MPFR version 3.1.1-p2, MPC version 1.0.1
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        Compiler executable checksum: 5218dff67807eecb1abfd37f60a80ce7
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_c71bb.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-march=armv5te' '-mtls-dialect=gnu' '-funwind-tables' '-D' '__CS_SOURCERYGXX_MAJ__=2014' '-D' '__CS_SOURCERYGXX_MIN__=5' '-D' '__CS_SOURCERYGXX_REV__=29'
+         /usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/../../../../arm-none-linux-gnueabi/bin/as -v -march=armv5te -meabi=5 -o CMakeFiles/cmTC_c71bb.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccXmWZME.s
+        GNU assembler version 2.24.51 (arm-none-linux-gnueabi) using BFD version (Sourcery CodeBench Lite 2014.05-29) 2.24.51.20140217
+        COMPILER_PATH=/usr/local/arm/arm-2014.05/bin/../libexec/gcc/arm-none-linux-gnueabi/4.8.3/:/usr/local/arm/arm-2014.05/bin/../libexec/gcc/:/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/../../../../arm-none-linux-gnueabi/bin/
+        LIBRARY_PATH=/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/:/usr/local/arm/arm-2014.05/bin/../lib/gcc/:/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/../../../../arm-none-linux-gnueabi/lib/:/usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc/lib/:/usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_c71bb.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-march=armv5te' '-mtls-dialect=gnu' '-funwind-tables' '-D' '__CS_SOURCERYGXX_MAJ__=2014' '-D' '__CS_SOURCERYGXX_MIN__=5' '-D' '__CS_SOURCERYGXX_REV__=29'
+        Linking CXX executable cmTC_c71bb
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c71bb.dir/link.txt --verbose=1
+        /usr/local/arm/arm-2014.05/bin/arm-none-linux-gnueabi-g++  -v CMakeFiles/cmTC_c71bb.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_c71bb 
+        Using built-in specs.
+        COLLECT_GCC=/usr/local/arm/arm-2014.05/bin/arm-none-linux-gnueabi-g++
+        COLLECT_LTO_WRAPPER=/usr/local/arm/arm-2014.05/bin/../libexec/gcc/arm-none-linux-gnueabi/4.8.3/lto-wrapper
+        Target: arm-none-linux-gnueabi
+        Configured with: /scratch/maciej/arm-linux-2014.05-rel/src/gcc-4.8-2014.05/configure --build=i686-pc-linux-gnu --host=i686-pc-linux-gnu --target=arm-none-linux-gnueabi --enable-threads --disable-libmudflap --disable-libssp --disable-libstdcxx-pch --enable-extra-sgxxlite-multilibs --with-arch=armv5te --with-gnu-as --with-gnu-ld --with-specs='%{save-temps: -fverbose-asm} %{funwind-tables|fno-unwind-tables|mabi=*|ffreestanding|nostdlib:;:-funwind-tables} -D__CS_SOURCERYGXX_MAJ__=2014 -D__CS_SOURCERYGXX_MIN__=5 -D__CS_SOURCERYGXX_REV__=29' --enable-languages=c,c++ --enable-shared --enable-lto --enable-symvers=gnu --enable-__cxa_atexit --with-pkgversion='Sourcery CodeBench Lite 2014.05-29' --with-bugurl=https://sourcery.mentor.com/GNUToolchain/ --disable-nls --prefix=/opt/codesourcery --with-sysroot=/opt/codesourcery/arm-none-linux-gnueabi/libc --with-build-sysroot=/scratch/maciej/arm-linux-2014.05-rel/install/opt/codesourcery/arm-none-linux-gnueabi/libc --with-gmp=/scratch/maciej/arm-linux-2014.05-rel/obj/pkg-2014.05-29-arm-none-linux-gnueabi/arm-2014.05-29-arm-none-linux-gnueabi.extras/host-libs-i686-pc-linux-gnu/usr --with-mpfr=/scratch/maciej/arm-linux-2014.05-rel/obj/pkg-2014.05-29-arm-none-linux-gnueabi/arm-2014.05-29-arm-none-linux-gnueabi.extras/host-libs-i686-pc-linux-gnu/usr --with-mpc=/scratch/maciej/arm-linux-2014.05-rel/obj/pkg-2014.05-29-arm-none-linux-gnueabi/arm-2014.05-29-arm-none-linux-gnueabi.extras/host-libs-i686-pc-linux-gnu/usr --with-isl=/scratch/maciej/arm-linux-2014.05-rel/obj/pkg-2014.05-29-arm-none-linux-gnueabi/arm-2014.05-29-arm-none-linux-gnueabi.extras/host-libs-i686-pc-linux-gnu/usr --with-cloog=/scratch/maciej/arm-linux-2014.05-rel/obj/pkg-2014.05-29-arm-none-linux-gnueabi/arm-2014.05-29-arm-none-linux-gnueabi.extras/host-libs-i686-pc-linux-gnu/usr --disable-libgomp --disable-libitm --enable-libatomic --disable-libssp --enable-poison-system-directories --with-build-time-tools=/scratch/maciej/arm-linux-2014.05-rel/install/opt/codesourcery/arm-none-linux-gnueabi/bin --with-build-time-tools=/scratch/maciej/arm-linux-2014.05-rel/install/opt/codesourcery/arm-none-linux-gnueabi/bin SED=sed
+        Thread model: posix
+        gcc version 4.8.3 20140320 (prerelease) (Sourcery CodeBench Lite 2014.05-29) 
+        COMPILER_PATH=/usr/local/arm/arm-2014.05/bin/../libexec/gcc/arm-none-linux-gnueabi/4.8.3/:/usr/local/arm/arm-2014.05/bin/../libexec/gcc/:/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/../../../../arm-none-linux-gnueabi/bin/
+        LIBRARY_PATH=/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/:/usr/local/arm/arm-2014.05/bin/../lib/gcc/:/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/../../../../arm-none-linux-gnueabi/lib/:/usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc/lib/:/usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_c71bb' '-shared-libgcc' '-march=armv5te' '-mtls-dialect=gnu' '-funwind-tables' '-D' '__CS_SOURCERYGXX_MAJ__=2014' '-D' '__CS_SOURCERYGXX_MIN__=5' '-D' '__CS_SOURCERYGXX_REV__=29'
+         /usr/local/arm/arm-2014.05/bin/../libexec/gcc/arm-none-linux-gnueabi/4.8.3/collect2 --sysroot=/usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc --eh-frame-hdr -dynamic-linker /lib/ld-linux.so.3 -X -m armelf_linux_eabi -o cmTC_c71bb /usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc/usr/lib/crt1.o /usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc/usr/lib/crti.o /usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/crtbegin.o -L/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3 -L/usr/local/arm/arm-2014.05/bin/../lib/gcc -L/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/../../../../arm-none-linux-gnueabi/lib -L/usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc/lib -L/usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc/usr/lib CMakeFiles/cmTC_c71bb.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/crtend.o /usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc/usr/lib/crtn.o
+        gmake[1]: Leaving directory '/home/lisai/workspace/chinese_chess/build/CMakeFiles/CMakeScratch/TryCompile-AEFs73'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:127 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:7 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/../../../../arm-none-linux-gnueabi/include/c++/4.8.3]
+          add: [/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/../../../../arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi]
+          add: [/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/../../../../arm-none-linux-gnueabi/include/c++/4.8.3/backward]
+          add: [/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/include]
+          add: [/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/include-fixed]
+          add: [/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/../../../../arm-none-linux-gnueabi/include]
+          add: [/usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc/usr/include]
+        end of search list found
+        collapse include dir [/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/../../../../arm-none-linux-gnueabi/include/c++/4.8.3] ==> [/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3]
+        collapse include dir [/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/../../../../arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi] ==> [/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi]
+        collapse include dir [/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/../../../../arm-none-linux-gnueabi/include/c++/4.8.3/backward] ==> [/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/backward]
+        collapse include dir [/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/include] ==> [/usr/local/arm/arm-2014.05/lib/gcc/arm-none-linux-gnueabi/4.8.3/include]
+        collapse include dir [/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/include-fixed] ==> [/usr/local/arm/arm-2014.05/lib/gcc/arm-none-linux-gnueabi/4.8.3/include-fixed]
+        collapse include dir [/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/../../../../arm-none-linux-gnueabi/include] ==> [/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include]
+        collapse include dir [/usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc/usr/include] ==> [/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include]
+        implicit include dirs: [/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3;/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi;/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/backward;/usr/local/arm/arm-2014.05/lib/gcc/arm-none-linux-gnueabi/4.8.3/include;/usr/local/arm/arm-2014.05/lib/gcc/arm-none-linux-gnueabi/4.8.3/include-fixed;/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include;/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:159 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:7 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(arm-none-linux-gnueabi-ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        ignore line: [Change Dir: '/home/lisai/workspace/chinese_chess/build/CMakeFiles/CMakeScratch/TryCompile-AEFs73']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_c71bb/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_c71bb.dir/build.make CMakeFiles/cmTC_c71bb.dir/build]
+        ignore line: [gmake[1]: Entering directory '/home/lisai/workspace/chinese_chess/build/CMakeFiles/CMakeScratch/TryCompile-AEFs73']
+        ignore line: [Building CXX object CMakeFiles/cmTC_c71bb.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/usr/local/arm/arm-2014.05/bin/arm-none-linux-gnueabi-g++   -v -o CMakeFiles/cmTC_c71bb.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/local/arm/arm-2014.05/bin/arm-none-linux-gnueabi-g++]
+        ignore line: [Target: arm-none-linux-gnueabi]
+        ignore line: [Configured with: /scratch/maciej/arm-linux-2014.05-rel/src/gcc-4.8-2014.05/configure --build=i686-pc-linux-gnu --host=i686-pc-linux-gnu --target=arm-none-linux-gnueabi --enable-threads --disable-libmudflap --disable-libssp --disable-libstdcxx-pch --enable-extra-sgxxlite-multilibs --with-arch=armv5te --with-gnu-as --with-gnu-ld --with-specs='%{save-temps: -fverbose-asm} %{funwind-tables|fno-unwind-tables|mabi=*|ffreestanding|nostdlib:]
+        ignore line: [:-funwind-tables} -D__CS_SOURCERYGXX_MAJ__=2014 -D__CS_SOURCERYGXX_MIN__=5 -D__CS_SOURCERYGXX_REV__=29' --enable-languages=c c++ --enable-shared --enable-lto --enable-symvers=gnu --enable-__cxa_atexit --with-pkgversion='Sourcery CodeBench Lite 2014.05-29' --with-bugurl=https://sourcery.mentor.com/GNUToolchain/ --disable-nls --prefix=/opt/codesourcery --with-sysroot=/opt/codesourcery/arm-none-linux-gnueabi/libc --with-build-sysroot=/scratch/maciej/arm-linux-2014.05-rel/install/opt/codesourcery/arm-none-linux-gnueabi/libc --with-gmp=/scratch/maciej/arm-linux-2014.05-rel/obj/pkg-2014.05-29-arm-none-linux-gnueabi/arm-2014.05-29-arm-none-linux-gnueabi.extras/host-libs-i686-pc-linux-gnu/usr --with-mpfr=/scratch/maciej/arm-linux-2014.05-rel/obj/pkg-2014.05-29-arm-none-linux-gnueabi/arm-2014.05-29-arm-none-linux-gnueabi.extras/host-libs-i686-pc-linux-gnu/usr --with-mpc=/scratch/maciej/arm-linux-2014.05-rel/obj/pkg-2014.05-29-arm-none-linux-gnueabi/arm-2014.05-29-arm-none-linux-gnueabi.extras/host-libs-i686-pc-linux-gnu/usr --with-isl=/scratch/maciej/arm-linux-2014.05-rel/obj/pkg-2014.05-29-arm-none-linux-gnueabi/arm-2014.05-29-arm-none-linux-gnueabi.extras/host-libs-i686-pc-linux-gnu/usr --with-cloog=/scratch/maciej/arm-linux-2014.05-rel/obj/pkg-2014.05-29-arm-none-linux-gnueabi/arm-2014.05-29-arm-none-linux-gnueabi.extras/host-libs-i686-pc-linux-gnu/usr --disable-libgomp --disable-libitm --enable-libatomic --disable-libssp --enable-poison-system-directories --with-build-time-tools=/scratch/maciej/arm-linux-2014.05-rel/install/opt/codesourcery/arm-none-linux-gnueabi/bin --with-build-time-tools=/scratch/maciej/arm-linux-2014.05-rel/install/opt/codesourcery/arm-none-linux-gnueabi/bin SED=sed]
+        ignore line: [Thread model: posix]
+        ignore line: [gcc version 4.8.3 20140320 (prerelease) (Sourcery CodeBench Lite 2014.05-29) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_c71bb.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-march=armv5te' '-mtls-dialect=gnu' '-funwind-tables' '-D' '__CS_SOURCERYGXX_MAJ__=2014' '-D' '__CS_SOURCERYGXX_MIN__=5' '-D' '__CS_SOURCERYGXX_REV__=29']
+        ignore line: [ /usr/local/arm/arm-2014.05/bin/../libexec/gcc/arm-none-linux-gnueabi/4.8.3/cc1plus -quiet -v -iprefix /usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/ -isysroot /usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc -D_GNU_SOURCE -D __CS_SOURCERYGXX_MAJ__=2014 -D __CS_SOURCERYGXX_MIN__=5 -D __CS_SOURCERYGXX_REV__=29 /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpbase CMakeCXXCompilerABI.cpp -march=armv5te -mtls-dialect=gnu -auxbase-strip CMakeFiles/cmTC_c71bb.dir/CMakeCXXCompilerABI.cpp.o -version -funwind-tables -o /tmp/ccXmWZME.s]
+        ignore line: [GNU C++ (Sourcery CodeBench Lite 2014.05-29) version 4.8.3 20140320 (prerelease) (arm-none-linux-gnueabi)]
+        ignore line: [	compiled by GNU C version 4.7.2  GMP version 5.0.5  MPFR version 3.1.1-p2  MPC version 1.0.1]
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring duplicate directory "/usr/local/arm/arm-2014.05/bin/../lib/gcc/../../lib/gcc/arm-none-linux-gnueabi/4.8.3/../../../../arm-none-linux-gnueabi/include/c++/4.8.3"]
+        ignore line: [ignoring duplicate directory "/usr/local/arm/arm-2014.05/bin/../lib/gcc/../../lib/gcc/arm-none-linux-gnueabi/4.8.3/../../../../arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi"]
+        ignore line: [ignoring duplicate directory "/usr/local/arm/arm-2014.05/bin/../lib/gcc/../../lib/gcc/arm-none-linux-gnueabi/4.8.3/../../../../arm-none-linux-gnueabi/include/c++/4.8.3/backward"]
+        ignore line: [ignoring duplicate directory "/usr/local/arm/arm-2014.05/bin/../lib/gcc/../../lib/gcc/arm-none-linux-gnueabi/4.8.3/include"]
+        ignore line: [ignoring nonexistent directory "/usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc/usr/local/include"]
+        ignore line: [ignoring duplicate directory "/usr/local/arm/arm-2014.05/bin/../lib/gcc/../../lib/gcc/arm-none-linux-gnueabi/4.8.3/include-fixed"]
+        ignore line: [ignoring duplicate directory "/usr/local/arm/arm-2014.05/bin/../lib/gcc/../../lib/gcc/arm-none-linux-gnueabi/4.8.3/../../../../arm-none-linux-gnueabi/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/../../../../arm-none-linux-gnueabi/include/c++/4.8.3]
+        ignore line: [ /usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/../../../../arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi]
+        ignore line: [ /usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/../../../../arm-none-linux-gnueabi/include/c++/4.8.3/backward]
+        ignore line: [ /usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/include]
+        ignore line: [ /usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/include-fixed]
+        ignore line: [ /usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/../../../../arm-none-linux-gnueabi/include]
+        ignore line: [ /usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc/usr/include]
+        ignore line: [End of search list.]
+        ignore line: [GNU C++ (Sourcery CodeBench Lite 2014.05-29) version 4.8.3 20140320 (prerelease) (arm-none-linux-gnueabi)]
+        ignore line: [	compiled by GNU C version 4.7.2  GMP version 5.0.5  MPFR version 3.1.1-p2  MPC version 1.0.1]
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [Compiler executable checksum: 5218dff67807eecb1abfd37f60a80ce7]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_c71bb.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-march=armv5te' '-mtls-dialect=gnu' '-funwind-tables' '-D' '__CS_SOURCERYGXX_MAJ__=2014' '-D' '__CS_SOURCERYGXX_MIN__=5' '-D' '__CS_SOURCERYGXX_REV__=29']
+        ignore line: [ /usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/../../../../arm-none-linux-gnueabi/bin/as -v -march=armv5te -meabi=5 -o CMakeFiles/cmTC_c71bb.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccXmWZME.s]
+        ignore line: [GNU assembler version 2.24.51 (arm-none-linux-gnueabi) using BFD version (Sourcery CodeBench Lite 2014.05-29) 2.24.51.20140217]
+        ignore line: [COMPILER_PATH=/usr/local/arm/arm-2014.05/bin/../libexec/gcc/arm-none-linux-gnueabi/4.8.3/:/usr/local/arm/arm-2014.05/bin/../libexec/gcc/:/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/../../../../arm-none-linux-gnueabi/bin/]
+        ignore line: [LIBRARY_PATH=/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/:/usr/local/arm/arm-2014.05/bin/../lib/gcc/:/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/../../../../arm-none-linux-gnueabi/lib/:/usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc/lib/:/usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_c71bb.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-march=armv5te' '-mtls-dialect=gnu' '-funwind-tables' '-D' '__CS_SOURCERYGXX_MAJ__=2014' '-D' '__CS_SOURCERYGXX_MIN__=5' '-D' '__CS_SOURCERYGXX_REV__=29']
+        ignore line: [Linking CXX executable cmTC_c71bb]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c71bb.dir/link.txt --verbose=1]
+        ignore line: [/usr/local/arm/arm-2014.05/bin/arm-none-linux-gnueabi-g++  -v CMakeFiles/cmTC_c71bb.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_c71bb ]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/local/arm/arm-2014.05/bin/arm-none-linux-gnueabi-g++]
+        ignore line: [COLLECT_LTO_WRAPPER=/usr/local/arm/arm-2014.05/bin/../libexec/gcc/arm-none-linux-gnueabi/4.8.3/lto-wrapper]
+        ignore line: [Target: arm-none-linux-gnueabi]
+        ignore line: [Configured with: /scratch/maciej/arm-linux-2014.05-rel/src/gcc-4.8-2014.05/configure --build=i686-pc-linux-gnu --host=i686-pc-linux-gnu --target=arm-none-linux-gnueabi --enable-threads --disable-libmudflap --disable-libssp --disable-libstdcxx-pch --enable-extra-sgxxlite-multilibs --with-arch=armv5te --with-gnu-as --with-gnu-ld --with-specs='%{save-temps: -fverbose-asm} %{funwind-tables|fno-unwind-tables|mabi=*|ffreestanding|nostdlib:]
+        ignore line: [:-funwind-tables} -D__CS_SOURCERYGXX_MAJ__=2014 -D__CS_SOURCERYGXX_MIN__=5 -D__CS_SOURCERYGXX_REV__=29' --enable-languages=c c++ --enable-shared --enable-lto --enable-symvers=gnu --enable-__cxa_atexit --with-pkgversion='Sourcery CodeBench Lite 2014.05-29' --with-bugurl=https://sourcery.mentor.com/GNUToolchain/ --disable-nls --prefix=/opt/codesourcery --with-sysroot=/opt/codesourcery/arm-none-linux-gnueabi/libc --with-build-sysroot=/scratch/maciej/arm-linux-2014.05-rel/install/opt/codesourcery/arm-none-linux-gnueabi/libc --with-gmp=/scratch/maciej/arm-linux-2014.05-rel/obj/pkg-2014.05-29-arm-none-linux-gnueabi/arm-2014.05-29-arm-none-linux-gnueabi.extras/host-libs-i686-pc-linux-gnu/usr --with-mpfr=/scratch/maciej/arm-linux-2014.05-rel/obj/pkg-2014.05-29-arm-none-linux-gnueabi/arm-2014.05-29-arm-none-linux-gnueabi.extras/host-libs-i686-pc-linux-gnu/usr --with-mpc=/scratch/maciej/arm-linux-2014.05-rel/obj/pkg-2014.05-29-arm-none-linux-gnueabi/arm-2014.05-29-arm-none-linux-gnueabi.extras/host-libs-i686-pc-linux-gnu/usr --with-isl=/scratch/maciej/arm-linux-2014.05-rel/obj/pkg-2014.05-29-arm-none-linux-gnueabi/arm-2014.05-29-arm-none-linux-gnueabi.extras/host-libs-i686-pc-linux-gnu/usr --with-cloog=/scratch/maciej/arm-linux-2014.05-rel/obj/pkg-2014.05-29-arm-none-linux-gnueabi/arm-2014.05-29-arm-none-linux-gnueabi.extras/host-libs-i686-pc-linux-gnu/usr --disable-libgomp --disable-libitm --enable-libatomic --disable-libssp --enable-poison-system-directories --with-build-time-tools=/scratch/maciej/arm-linux-2014.05-rel/install/opt/codesourcery/arm-none-linux-gnueabi/bin --with-build-time-tools=/scratch/maciej/arm-linux-2014.05-rel/install/opt/codesourcery/arm-none-linux-gnueabi/bin SED=sed]
+        ignore line: [Thread model: posix]
+        ignore line: [gcc version 4.8.3 20140320 (prerelease) (Sourcery CodeBench Lite 2014.05-29) ]
+        ignore line: [COMPILER_PATH=/usr/local/arm/arm-2014.05/bin/../libexec/gcc/arm-none-linux-gnueabi/4.8.3/:/usr/local/arm/arm-2014.05/bin/../libexec/gcc/:/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/../../../../arm-none-linux-gnueabi/bin/]
+        ignore line: [LIBRARY_PATH=/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/:/usr/local/arm/arm-2014.05/bin/../lib/gcc/:/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/../../../../arm-none-linux-gnueabi/lib/:/usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc/lib/:/usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_c71bb' '-shared-libgcc' '-march=armv5te' '-mtls-dialect=gnu' '-funwind-tables' '-D' '__CS_SOURCERYGXX_MAJ__=2014' '-D' '__CS_SOURCERYGXX_MIN__=5' '-D' '__CS_SOURCERYGXX_REV__=29']
+        link line: [ /usr/local/arm/arm-2014.05/bin/../libexec/gcc/arm-none-linux-gnueabi/4.8.3/collect2 --sysroot=/usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc --eh-frame-hdr -dynamic-linker /lib/ld-linux.so.3 -X -m armelf_linux_eabi -o cmTC_c71bb /usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc/usr/lib/crt1.o /usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc/usr/lib/crti.o /usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/crtbegin.o -L/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3 -L/usr/local/arm/arm-2014.05/bin/../lib/gcc -L/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/../../../../arm-none-linux-gnueabi/lib -L/usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc/lib -L/usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc/usr/lib CMakeFiles/cmTC_c71bb.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/crtend.o /usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc/usr/lib/crtn.o]
+          arg [/usr/local/arm/arm-2014.05/bin/../libexec/gcc/arm-none-linux-gnueabi/4.8.3/collect2] ==> ignore
+          arg [--sysroot=/usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib/ld-linux.so.3] ==> ignore
+          arg [-X] ==> ignore
+          arg [-m] ==> ignore
+          arg [armelf_linux_eabi] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_c71bb] ==> ignore
+          arg [/usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc/usr/lib/crt1.o] ==> obj [/usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc/usr/lib/crt1.o]
+          arg [/usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc/usr/lib/crti.o] ==> obj [/usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc/usr/lib/crti.o]
+          arg [/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/crtbegin.o] ==> obj [/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/crtbegin.o]
+          arg [-L/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3] ==> dir [/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3]
+          arg [-L/usr/local/arm/arm-2014.05/bin/../lib/gcc] ==> dir [/usr/local/arm/arm-2014.05/bin/../lib/gcc]
+          arg [-L/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/../../../../arm-none-linux-gnueabi/lib] ==> dir [/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/../../../../arm-none-linux-gnueabi/lib]
+          arg [-L/usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc/lib] ==> dir [/usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc/lib]
+          arg [-L/usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc/usr/lib] ==> dir [/usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc/usr/lib]
+          arg [CMakeFiles/cmTC_c71bb.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [-lm] ==> lib [m]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lc] ==> lib [c]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/crtend.o] ==> obj [/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/crtend.o]
+          arg [/usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc/usr/lib/crtn.o] ==> obj [/usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc/usr/lib/crtn.o]
+        collapse obj [/usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc/usr/lib/crt1.o] ==> [/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/lib/crt1.o]
+        collapse obj [/usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc/usr/lib/crti.o] ==> [/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/lib/crti.o]
+        collapse obj [/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/crtbegin.o] ==> [/usr/local/arm/arm-2014.05/lib/gcc/arm-none-linux-gnueabi/4.8.3/crtbegin.o]
+        collapse obj [/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/crtend.o] ==> [/usr/local/arm/arm-2014.05/lib/gcc/arm-none-linux-gnueabi/4.8.3/crtend.o]
+        collapse obj [/usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc/usr/lib/crtn.o] ==> [/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/lib/crtn.o]
+        collapse library dir [/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3] ==> [/usr/local/arm/arm-2014.05/lib/gcc/arm-none-linux-gnueabi/4.8.3]
+        collapse library dir [/usr/local/arm/arm-2014.05/bin/../lib/gcc] ==> [/usr/local/arm/arm-2014.05/lib/gcc]
+        collapse library dir [/usr/local/arm/arm-2014.05/bin/../lib/gcc/arm-none-linux-gnueabi/4.8.3/../../../../arm-none-linux-gnueabi/lib] ==> [/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/lib]
+        collapse library dir [/usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc/lib] ==> [/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/lib]
+        collapse library dir [/usr/local/arm/arm-2014.05/bin/../arm-none-linux-gnueabi/libc/usr/lib] ==> [/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/lib]
+        implicit libs: [stdc++;m;gcc_s;gcc;c;gcc_s;gcc]
+        implicit objs: [/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/lib/crt1.o;/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/lib/crti.o;/usr/local/arm/arm-2014.05/lib/gcc/arm-none-linux-gnueabi/4.8.3/crtbegin.o;/usr/local/arm/arm-2014.05/lib/gcc/arm-none-linux-gnueabi/4.8.3/crtend.o;/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/lib/crtn.o]
+        implicit dirs: [/usr/local/arm/arm-2014.05/lib/gcc/arm-none-linux-gnueabi/4.8.3;/usr/local/arm/arm-2014.05/lib/gcc;/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/lib;/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/lib;/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/FeatureTesting.cmake:34 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/FeatureTesting.cmake:84 (_record_compiler_features)"
+      - "/usr/share/cmake-3.28/Modules/Compiler/CMakeCommonCompilerMacros.cmake:121 (_record_compiler_features_cxx)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompileFeatures.cmake:70 (cmake_record_cxx_compile_features)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCXXCompiler.cmake:70 (CMAKE_DETERMINE_COMPILE_FEATURES)"
+      - "CMakeLists.txt:7 (project)"
+    checks:
+      - "Detecting CXX compile features"
+    directories:
+      source: "/home/lisai/workspace/chinese_chess/build/CMakeFiles/CMakeScratch/TryCompile-uodTxg"
+      binary: "/home/lisai/workspace/chinese_chess/build/CMakeFiles/CMakeScratch/TryCompile-uodTxg"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_FEATURE_TEST"
+      cached: true
+      stdout: |
+        Change Dir: '/home/lisai/workspace/chinese_chess/build/CMakeFiles/CMakeScratch/TryCompile-uodTxg'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_2b22d/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_2b22d.dir/build.make CMakeFiles/cmTC_2b22d.dir/build
+        gmake[1]: 进入目录“/home/lisai/workspace/chinese_chess/build/CMakeFiles/CMakeScratch/TryCompile-uodTxg”
+        Building CXX object CMakeFiles/cmTC_2b22d.dir/feature_tests.cxx.o
+        /usr/local/arm/arm-2014.05/bin/arm-none-linux-gnueabi-g++   -std=c++1y -o CMakeFiles/cmTC_2b22d.dir/feature_tests.cxx.o -c /home/lisai/workspace/chinese_chess/build/CMakeFiles/CMakeScratch/TryCompile-uodTxg/feature_tests.cxx
+        Linking CXX executable cmTC_2b22d
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_2b22d.dir/link.txt --verbose=1
+        /usr/local/arm/arm-2014.05/bin/arm-none-linux-gnueabi-g++ CMakeFiles/cmTC_2b22d.dir/feature_tests.cxx.o -o cmTC_2b22d 
+        gmake[1]: 离开目录“/home/lisai/workspace/chinese_chess/build/CMakeFiles/CMakeScratch/TryCompile-uodTxg”
+        
+      exitCode: 0
+...

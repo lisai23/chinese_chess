@@ -1,0 +1,7 @@
+/home/lisai/workspace/chinese_chess/build/CMakeFiles/png_test.dir
+/home/lisai/workspace/chinese_chess/build/CMakeFiles/edit_cache.dir
+/home/lisai/workspace/chinese_chess/build/CMakeFiles/rebuild_cache.dir
+/home/lisai/workspace/chinese_chess/build/CMakeFiles/list_install_components.dir
+/home/lisai/workspace/chinese_chess/build/CMakeFiles/install.dir
+/home/lisai/workspace/chinese_chess/build/CMakeFiles/install/local.dir
+/home/lisai/workspace/chinese_chess/build/CMakeFiles/install/strip.dir

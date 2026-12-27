@@ -1,0 +1,14 @@
+convert 01_shuai.png -fuzz 5% -transparent white 01_shuai_transparent.png
+convert 02_jiang.png -fuzz 5% -transparent white 02_jiang_transparent.png
+convert 03_ma.png -fuzz 5% -transparent white 03_ma_transparent.png
+convert 04_pao.png -fuzz 5% -transparent white 04_pao_transparent.png
+convert 05_che_r.png -fuzz 5% -transparent white 05_che_r_transparent.png
+convert 06_che_b.png -fuzz 5% -transparent white 06_che_b_transparent.png
+convert 07_pao_r.png -fuzz 5% -transparent white 07_pao_r_transparent.png
+convert 08_ma_b.png -fuzz 5% -transparent white 08_ma_b_transparent.png
+convert 09_xiang.png -fuzz 5% -transparent white 09_xiang_transparent.png
+convert 10_xiang_b.png -fuzz 5% -transparent white 10_xiang_b_transparent.png
+convert 11_shi.png -fuzz 5% -transparent white 11_shi_transparent.png
+convert 12_shi_b.png -fuzz 5% -transparent white 12_shi_b_transparent.png
+convert 13_bing.png -fuzz 5% -transparent white 13_bing_transparent.png
+convert 14_zu.png -fuzz 5% -transparent white 14_zu_transparent.png

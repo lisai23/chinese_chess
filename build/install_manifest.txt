@@ -1,0 +1,3 @@
+/home/lisai/workspace/chinese_chess/out/bin/png_test
+/home/lisai/workspace/chinese_chess/out/lib/libpng.so
+/home/lisai/workspace/chinese_chess/out/lib/libz.so
