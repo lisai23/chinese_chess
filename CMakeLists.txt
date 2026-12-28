@@ -18,6 +18,7 @@ include_directories(${PROJECT_SOURCE_DIR}/log/)
 include_directories(${PROJECT_SOURCE_DIR}/chess/)
 include_directories(${PROJECT_SOURCE_DIR}/common/)
 include_directories(${PROJECT_SOURCE_DIR}/page/)
+include_directories(${PROJECT_SOURCE_DIR}/event/)
 
 # 递归收集 src 目录下所有 .cpp 文件
 file(GLOB_RECURSE MY_SOURCES CONFIGURE_DEPENDS
@@ -26,6 +27,7 @@ file(GLOB_RECURSE MY_SOURCES CONFIGURE_DEPENDS
     "${CMAKE_CURRENT_SOURCE_DIR}/log/*.cpp"
     "${CMAKE_CURRENT_SOURCE_DIR}/chess/*.cpp"
     "${CMAKE_CURRENT_SOURCE_DIR}/page/*.cpp"
+    "${CMAKE_CURRENT_SOURCE_DIR}/event/*.cpp"
 )
 
 # 生成可执行文件
@@ -33,6 +35,7 @@ add_executable(chinese_chess ${MY_SOURCES})
 
 target_link_libraries(chinese_chess PRIVATE ${PROJECT_SOURCE_DIR}/image/zlib/lib/libz.so)
 target_link_libraries(chinese_chess PRIVATE ${PROJECT_SOURCE_DIR}/image/libpng/lib/libpng.so)
+target_link_libraries(chinese_chess PRIVATE pthread)
 
 set(CMAKE_INSTALL_PREFIX ${PROJECT_SOURCE_DIR})
 install(TARGETS chinese_chess RUNTIME DESTINATION out/bin)

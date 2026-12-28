@@ -6,6 +6,15 @@ ChessBoard::ChessBoard()
 
 ChessBoard::~ChessBoard()
 {
+    if (m_init.load())
+    {
+        if (!Deinit())
+        {
+            Debug_log("ChessBoard Deinit failed");
+            return;
+        }
+    }
+    Debug_log("ChessBoard destructure success");
 }
 
 bool ChessBoard::Init(st_ChessInfo &info)
@@ -39,6 +48,12 @@ bool ChessBoard::Init(st_ChessInfo &info)
     }
     
     m_init.store(true);
+    return true;
+}
+
+bool ChessBoard::Deinit()
+{
+    m_init.store(false);
     return true;
 }
 

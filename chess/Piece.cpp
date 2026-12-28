@@ -6,6 +6,15 @@ Piece::Piece()
 
 Piece::~Piece()
 {
+    if (m_init.load())
+    {
+        if (!Deinit())
+        {
+            Debug_log("Piece Deinit failed");
+            return;
+        }
+    }
+    Debug_log("Piece destructure success");
 }
 
 bool Piece::Init(st_ChessInfo &info)
@@ -40,6 +49,12 @@ bool Piece::Init(st_ChessInfo &info)
     }
     
     m_init.store(true);
+    return true;
+}
+
+bool Piece::Deinit()
+{
+    m_init.store(false);
     return true;
 }
 

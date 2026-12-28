@@ -81,12 +81,12 @@ clean: CMakeFiles/chinese_chess.dir/clean
 CMakeFiles/chinese_chess.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/chinese_chess.dir/build.make CMakeFiles/chinese_chess.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/chinese_chess.dir/build.make CMakeFiles/chinese_chess.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/lisai/workspace/chinese_chess/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9 "Built target chinese_chess"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/lisai/workspace/chinese_chess/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11 "Built target chinese_chess"
 .PHONY : CMakeFiles/chinese_chess.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/chinese_chess.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/lisai/workspace/chinese_chess/build/CMakeFiles 9
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/lisai/workspace/chinese_chess/build/CMakeFiles 11
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/chinese_chess.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/lisai/workspace/chinese_chess/build/CMakeFiles 0
 .PHONY : CMakeFiles/chinese_chess.dir/rule

@@ -4,6 +4,7 @@
 #include <memory>
 #include <string>
 #include <map>
+#include <atomic>
 
 struct st_Pos
 {

@@ -11,6 +11,7 @@ public:
     ~ChessBoard();
 
     bool Init(st_ChessInfo &info) override;
+    bool Deinit() override;
     bool Clear() override;
     bool IsClear() override;
     bool Display(st_Pos &pos);

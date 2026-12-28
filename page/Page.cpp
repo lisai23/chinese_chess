@@ -9,6 +9,15 @@ Page::Page(/* args */)
 
 Page::~Page()
 {
+    if (m_init.load())
+    {
+        if (!Deinit())
+        {
+            Debug_log("Page Deinit failed");
+            return;
+        }
+    }
+    Debug_log("Page destructure success");
 }
 
 bool Page::Init(std::string &path)
@@ -68,6 +77,7 @@ bool Page::Init(std::string &path)
 
 bool Page::Deinit()
 {
+    m_init.store(false);
     return true;
 }
 

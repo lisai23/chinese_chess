@@ -83,6 +83,15 @@ CMakeFiles/chinese_chess.dir/src/main.cpp.o: \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/setjmp.h \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/setjmp.h \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/timex.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/signal.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/signum.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/siginfo.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/sigaction.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/sigcontext.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/asm/sigcontext.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/sigstack.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/sys/ucontext.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/sigthread.h \
  /home/lisai/workspace/chinese_chess/image/ImagePNG.h \
  /home/lisai/workspace/chinese_chess/image/ImageBase.h \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/string \

@@ -2,6 +2,8 @@
 #include "log.h"
 #include "Piece.h"
 #include "ChessBoard.h"
+#include "ScreenManager.h"
+#include "Event.h"
 
 Game::Game(/* args */)
 {
@@ -73,12 +75,20 @@ bool Game::Init()
         }
     }
     
+    if (sScreenManager.Init())
+    {
+        Debug_log("ScreenManager Init Failed");
+    }
+
+    m_init.store(true);
+
     Debug_log("Game::Init end");
     return true;
 }
 
 bool Game::Deinit()
 {
+    m_init.store(false);
     return true;
 }
 
@@ -95,15 +105,56 @@ bool Game::Start()
         }
     }
     
+    sScreenManager.Start();
+    m_run.store(true);
+
     return true;
 }
 
 int32_t Game::Run()
 {
-
+    while (m_run.load())
+    {
+        if (!sEventManager.IsEmpty())  //如果队列为空，阻塞在这里
+        {
+            std::shared_ptr<Event> e = sEventManager.PopEvent();
+            if (nullptr != e)
+            {
+                switch (e->GetEventID())
+                {
+                case EventID::E_TouchEvent:
+                    HandleTouchEvent(e->GetData().cast<st_Pos>());
+                    break;
+                
+                default:
+                    Debug_log("unknown event id: %d", e->GetEventID());
+                    break;
+                }
+            }
+        }
+        else
+        {
+            Debug_log("event list empty and not wait for new event !!!");
+        }
+    }
+    
     return 0;
+}
+
+void Game::HandleTouchEvent(st_Pos pos)
+{
+    Debug_log("touch pos x: %d, y: %d", pos.x, pos.y);
 }
 
 Game::~Game()
 {
+    if (m_init.load())
+    {
+        if (!Deinit())
+        {
+            Debug_log("Game Deinit failed");
+            return;
+        }
+    }
+    Debug_log("Game destructure success");
 }

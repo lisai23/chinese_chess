@@ -7,11 +7,20 @@
 #include <sys/mman.h>
 #include <linux/fb.h>
 #include <png.h>
+#include <signal.h>
 #include "ImagePNG.h"
 #include "Game.h"
 
+void cleanup(int sig)
+{
+    Debug_log("cleanup");
+    
+    exit(0);
+}
+
 int main(int argc, char *argv[]) {
 
+    signal(SIGINT,cleanup);
     int fbfd = open("/dev/fb0", O_RDWR);
     if (fbfd < 0) { perror("open /dev/fb0"); return 1; }
 
@@ -32,10 +41,11 @@ int main(int argc, char *argv[]) {
     // png.LoadImage(png_path);
     // png.DrawImage(&vinfo, &finfo, fb, 1, 100, 100);
 
-    Game::Instance().Init();
-    Game::Instance().Start();
+    sGame.Init();
+    sGame.Start();
 
     munmap(fb, screensize);
     close(fbfd);
-    return Game::Instance().Run(); 
+    sGame.Run();
+    return 0; 
 }

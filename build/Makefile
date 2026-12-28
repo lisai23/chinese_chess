@@ -223,6 +223,30 @@ chess/Piece.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/chinese_chess.dir/build.make CMakeFiles/chinese_chess.dir/chess/Piece.cpp.s
 .PHONY : chess/Piece.cpp.s
 
+event/Event.o: event/Event.cpp.o
+.PHONY : event/Event.o
+
+# target to build an object file
+event/Event.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/chinese_chess.dir/build.make CMakeFiles/chinese_chess.dir/event/Event.cpp.o
+.PHONY : event/Event.cpp.o
+
+event/Event.i: event/Event.cpp.i
+.PHONY : event/Event.i
+
+# target to preprocess a source file
+event/Event.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/chinese_chess.dir/build.make CMakeFiles/chinese_chess.dir/event/Event.cpp.i
+.PHONY : event/Event.cpp.i
+
+event/Event.s: event/Event.cpp.s
+.PHONY : event/Event.s
+
+# target to generate assembly for a file
+event/Event.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/chinese_chess.dir/build.make CMakeFiles/chinese_chess.dir/event/Event.cpp.s
+.PHONY : event/Event.cpp.s
+
 image/ImageBMP.o: image/ImageBMP.cpp.o
 .PHONY : image/ImageBMP.o
 
@@ -319,6 +343,30 @@ page/Page.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/chinese_chess.dir/build.make CMakeFiles/chinese_chess.dir/page/Page.cpp.s
 .PHONY : page/Page.cpp.s
 
+page/ScreenManager.o: page/ScreenManager.cpp.o
+.PHONY : page/ScreenManager.o
+
+# target to build an object file
+page/ScreenManager.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/chinese_chess.dir/build.make CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.o
+.PHONY : page/ScreenManager.cpp.o
+
+page/ScreenManager.i: page/ScreenManager.cpp.i
+.PHONY : page/ScreenManager.i
+
+# target to preprocess a source file
+page/ScreenManager.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/chinese_chess.dir/build.make CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.i
+.PHONY : page/ScreenManager.cpp.i
+
+page/ScreenManager.s: page/ScreenManager.cpp.s
+.PHONY : page/ScreenManager.s
+
+# target to generate assembly for a file
+page/ScreenManager.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/chinese_chess.dir/build.make CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.s
+.PHONY : page/ScreenManager.cpp.s
+
 src/Game.o: src/Game.cpp.o
 .PHONY : src/Game.o
 
@@ -386,6 +434,9 @@ help:
 	@echo "... chess/Piece.o"
 	@echo "... chess/Piece.i"
 	@echo "... chess/Piece.s"
+	@echo "... event/Event.o"
+	@echo "... event/Event.i"
+	@echo "... event/Event.s"
 	@echo "... image/ImageBMP.o"
 	@echo "... image/ImageBMP.i"
 	@echo "... image/ImageBMP.s"
@@ -398,6 +449,9 @@ help:
 	@echo "... page/Page.o"
 	@echo "... page/Page.i"
 	@echo "... page/Page.s"
+	@echo "... page/ScreenManager.o"
+	@echo "... page/ScreenManager.i"
+	@echo "... page/ScreenManager.s"
 	@echo "... src/Game.o"
 	@echo "... src/Game.i"
 	@echo "... src/Game.s"

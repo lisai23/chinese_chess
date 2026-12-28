@@ -10,6 +10,7 @@ public:
     ~Piece();
 
     bool Init(st_ChessInfo &info) override;
+    bool Deinit() override;
     bool Move(st_Pos &pos) override;
     bool Clear() override;
     bool IsClear() override;
