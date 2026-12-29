@@ -167,6 +167,10 @@ CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.o: \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/shared_ptr.h \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/shared_ptr_base.h \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/backward/auto_ptr.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/vector \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_vector.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_bvector.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/vector.tcc \
  /home/lisai/workspace/chinese_chess/common/Common.h \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/map \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_tree.h \
@@ -175,12 +179,23 @@ CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.o: \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/atomic \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/atomic_base.h \
  /usr/local/arm/arm-2014.05/lib/gcc/arm-none-linux-gnueabi/4.8.3/include/stdbool.h \
- /home/lisai/workspace/chinese_chess/log/log.h \
+ /home/lisai/workspace/chinese_chess/page/Page.h \
+ /home/lisai/workspace/chinese_chess/image/ImageBase.h \
+ /home/lisai/workspace/chinese_chess/image/libpng/include/png.h \
+ /home/lisai/workspace/chinese_chess/image/libpng/include/pnglibconf.h \
+ /home/lisai/workspace/chinese_chess/image/libpng/include/pngconf.h \
+ /usr/local/arm/arm-2014.05/lib/gcc/arm-none-linux-gnueabi/4.8.3/include-fixed/limits.h \
+ /usr/local/arm/arm-2014.05/lib/gcc/arm-none-linux-gnueabi/4.8.3/include-fixed/syslimits.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/limits.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/posix1_lim.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/local_lim.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/linux/limits.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/posix2_lim.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/xopen_lim.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/setjmp.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/cstring \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/string.h \
- /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/vector \
- /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_vector.h \
- /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_bvector.h \
- /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/vector.tcc \
+ /home/lisai/workspace/chinese_chess/log/log.h \
  /home/lisai/workspace/chinese_chess/event/Event.h \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/list \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_list.h \

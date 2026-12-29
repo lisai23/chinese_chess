@@ -19,7 +19,11 @@ public:
     virtual bool Clear(){}
     virtual bool IsClear(){}
     virtual bool Display(st_Pos &pos){}
-    virtual st_ChessInfo getInfo(){}
+    virtual st_ChessInfo &getInfo(){}
+    virtual void OnClick(st_Pos &pos){}
+    virtual void Select(){}
+    virtual void Unselect(){}
+    virtual bool Eat(std::shared_ptr<ChessBase> obj){}
 };
 
 

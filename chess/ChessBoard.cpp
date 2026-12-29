@@ -1,4 +1,5 @@
 #include "ChessBoard.h"
+#include "Rules.h"
 
 ChessBoard::ChessBoard()
 {
@@ -20,8 +21,8 @@ ChessBoard::~ChessBoard()
 bool ChessBoard::Init(st_ChessInfo &info)
 {
     m_info = info;
-    Debug_log("path: %s, pos: (%d,%d), color: %s, type: %s",info.path.c_str(), 
-    info.pos.x, info.pos.y, PrintColorEnumName(info.color).c_str(), info.type.c_str());
+    Debug_log("path: %s, pos: (%d,%d), player: %s, type: %s",info.path.c_str(), 
+    info.pos.x, info.pos.y, PrintPlayerEnumName(info.player).c_str(), info.type.c_str());
     if (m_init.load())
     {
         Debug_log("ChessBoard has been inited");
@@ -46,6 +47,8 @@ bool ChessBoard::Init(st_ChessInfo &info)
         Debug_log("page init failed");
         return false;
     }
+    m_page->RegistOnClickCallback([this](st_Pos pos) {this->OnClick(pos);});
+    m_page->SetPageType(PageType::ChessBoardPage);
     
     m_init.store(true);
     return true;
@@ -92,7 +95,12 @@ bool ChessBoard::Display(st_Pos &pos)
     return true;
 }
 
-st_ChessInfo ChessBoard::getInfo()
+st_ChessInfo &ChessBoard::getInfo()
 {
     return m_info;
+}
+
+void ChessBoard::OnClick(st_Pos &pos)
+{
+    sRules.Step(std::shared_ptr<ChessBase>(this), pos);
 }

@@ -6,22 +6,23 @@
 #include <map>
 #include <atomic>
 
+//坐标分为显示坐标、点击坐标和象棋坐标
 struct st_Pos
 {
     int64_t x;
     int64_t y;
 };
 
-enum Color
+enum EPlayer
 {
     Red,
     Black
 };
 
-inline std::string PrintColorEnumName(Color color)
+inline std::string PrintPlayerEnumName(EPlayer player)
 {
     std::string ret = "Black";
-    if (Color::Red == color)
+    if (EPlayer::Red == player)
     {
         ret = "Red";
     }
@@ -32,7 +33,7 @@ struct st_ChessInfo
 {
     std::string path;
     st_Pos pos;
-    Color color;
+    EPlayer player;
     std::string type;
 };
 

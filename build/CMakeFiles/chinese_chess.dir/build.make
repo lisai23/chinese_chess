@@ -111,10 +111,38 @@ CMakeFiles/chinese_chess.dir/event/Event.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/chinese_chess.dir/event/Event.cpp.s"
 	/usr/local/arm/arm-2014.05/bin/arm-none-linux-gnueabi-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/lisai/workspace/chinese_chess/event/Event.cpp -o CMakeFiles/chinese_chess.dir/event/Event.cpp.s
 
+CMakeFiles/chinese_chess.dir/game/Game.cpp.o: CMakeFiles/chinese_chess.dir/flags.make
+CMakeFiles/chinese_chess.dir/game/Game.cpp.o: /home/lisai/workspace/chinese_chess/game/Game.cpp
+CMakeFiles/chinese_chess.dir/game/Game.cpp.o: CMakeFiles/chinese_chess.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/lisai/workspace/chinese_chess/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/chinese_chess.dir/game/Game.cpp.o"
+	/usr/local/arm/arm-2014.05/bin/arm-none-linux-gnueabi-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/chinese_chess.dir/game/Game.cpp.o -MF CMakeFiles/chinese_chess.dir/game/Game.cpp.o.d -o CMakeFiles/chinese_chess.dir/game/Game.cpp.o -c /home/lisai/workspace/chinese_chess/game/Game.cpp
+
+CMakeFiles/chinese_chess.dir/game/Game.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/chinese_chess.dir/game/Game.cpp.i"
+	/usr/local/arm/arm-2014.05/bin/arm-none-linux-gnueabi-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/lisai/workspace/chinese_chess/game/Game.cpp > CMakeFiles/chinese_chess.dir/game/Game.cpp.i
+
+CMakeFiles/chinese_chess.dir/game/Game.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/chinese_chess.dir/game/Game.cpp.s"
+	/usr/local/arm/arm-2014.05/bin/arm-none-linux-gnueabi-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/lisai/workspace/chinese_chess/game/Game.cpp -o CMakeFiles/chinese_chess.dir/game/Game.cpp.s
+
+CMakeFiles/chinese_chess.dir/game/Rules.cpp.o: CMakeFiles/chinese_chess.dir/flags.make
+CMakeFiles/chinese_chess.dir/game/Rules.cpp.o: /home/lisai/workspace/chinese_chess/game/Rules.cpp
+CMakeFiles/chinese_chess.dir/game/Rules.cpp.o: CMakeFiles/chinese_chess.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/lisai/workspace/chinese_chess/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/chinese_chess.dir/game/Rules.cpp.o"
+	/usr/local/arm/arm-2014.05/bin/arm-none-linux-gnueabi-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/chinese_chess.dir/game/Rules.cpp.o -MF CMakeFiles/chinese_chess.dir/game/Rules.cpp.o.d -o CMakeFiles/chinese_chess.dir/game/Rules.cpp.o -c /home/lisai/workspace/chinese_chess/game/Rules.cpp
+
+CMakeFiles/chinese_chess.dir/game/Rules.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/chinese_chess.dir/game/Rules.cpp.i"
+	/usr/local/arm/arm-2014.05/bin/arm-none-linux-gnueabi-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/lisai/workspace/chinese_chess/game/Rules.cpp > CMakeFiles/chinese_chess.dir/game/Rules.cpp.i
+
+CMakeFiles/chinese_chess.dir/game/Rules.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/chinese_chess.dir/game/Rules.cpp.s"
+	/usr/local/arm/arm-2014.05/bin/arm-none-linux-gnueabi-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/lisai/workspace/chinese_chess/game/Rules.cpp -o CMakeFiles/chinese_chess.dir/game/Rules.cpp.s
+
 CMakeFiles/chinese_chess.dir/image/ImageBMP.cpp.o: CMakeFiles/chinese_chess.dir/flags.make
 CMakeFiles/chinese_chess.dir/image/ImageBMP.cpp.o: /home/lisai/workspace/chinese_chess/image/ImageBMP.cpp
 CMakeFiles/chinese_chess.dir/image/ImageBMP.cpp.o: CMakeFiles/chinese_chess.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/lisai/workspace/chinese_chess/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/chinese_chess.dir/image/ImageBMP.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/lisai/workspace/chinese_chess/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/chinese_chess.dir/image/ImageBMP.cpp.o"
 	/usr/local/arm/arm-2014.05/bin/arm-none-linux-gnueabi-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/chinese_chess.dir/image/ImageBMP.cpp.o -MF CMakeFiles/chinese_chess.dir/image/ImageBMP.cpp.o.d -o CMakeFiles/chinese_chess.dir/image/ImageBMP.cpp.o -c /home/lisai/workspace/chinese_chess/image/ImageBMP.cpp
 
 CMakeFiles/chinese_chess.dir/image/ImageBMP.cpp.i: cmake_force
@@ -128,7 +156,7 @@ CMakeFiles/chinese_chess.dir/image/ImageBMP.cpp.s: cmake_force
 CMakeFiles/chinese_chess.dir/image/ImagePNG.cpp.o: CMakeFiles/chinese_chess.dir/flags.make
 CMakeFiles/chinese_chess.dir/image/ImagePNG.cpp.o: /home/lisai/workspace/chinese_chess/image/ImagePNG.cpp
 CMakeFiles/chinese_chess.dir/image/ImagePNG.cpp.o: CMakeFiles/chinese_chess.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/lisai/workspace/chinese_chess/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/chinese_chess.dir/image/ImagePNG.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/lisai/workspace/chinese_chess/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/chinese_chess.dir/image/ImagePNG.cpp.o"
 	/usr/local/arm/arm-2014.05/bin/arm-none-linux-gnueabi-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/chinese_chess.dir/image/ImagePNG.cpp.o -MF CMakeFiles/chinese_chess.dir/image/ImagePNG.cpp.o.d -o CMakeFiles/chinese_chess.dir/image/ImagePNG.cpp.o -c /home/lisai/workspace/chinese_chess/image/ImagePNG.cpp
 
 CMakeFiles/chinese_chess.dir/image/ImagePNG.cpp.i: cmake_force
@@ -142,7 +170,7 @@ CMakeFiles/chinese_chess.dir/image/ImagePNG.cpp.s: cmake_force
 CMakeFiles/chinese_chess.dir/log/log.cpp.o: CMakeFiles/chinese_chess.dir/flags.make
 CMakeFiles/chinese_chess.dir/log/log.cpp.o: /home/lisai/workspace/chinese_chess/log/log.cpp
 CMakeFiles/chinese_chess.dir/log/log.cpp.o: CMakeFiles/chinese_chess.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/lisai/workspace/chinese_chess/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/chinese_chess.dir/log/log.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/lisai/workspace/chinese_chess/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/chinese_chess.dir/log/log.cpp.o"
 	/usr/local/arm/arm-2014.05/bin/arm-none-linux-gnueabi-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/chinese_chess.dir/log/log.cpp.o -MF CMakeFiles/chinese_chess.dir/log/log.cpp.o.d -o CMakeFiles/chinese_chess.dir/log/log.cpp.o -c /home/lisai/workspace/chinese_chess/log/log.cpp
 
 CMakeFiles/chinese_chess.dir/log/log.cpp.i: cmake_force
@@ -153,10 +181,24 @@ CMakeFiles/chinese_chess.dir/log/log.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/chinese_chess.dir/log/log.cpp.s"
 	/usr/local/arm/arm-2014.05/bin/arm-none-linux-gnueabi-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/lisai/workspace/chinese_chess/log/log.cpp -o CMakeFiles/chinese_chess.dir/log/log.cpp.s
 
+CMakeFiles/chinese_chess.dir/main.cpp.o: CMakeFiles/chinese_chess.dir/flags.make
+CMakeFiles/chinese_chess.dir/main.cpp.o: /home/lisai/workspace/chinese_chess/main.cpp
+CMakeFiles/chinese_chess.dir/main.cpp.o: CMakeFiles/chinese_chess.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/lisai/workspace/chinese_chess/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/chinese_chess.dir/main.cpp.o"
+	/usr/local/arm/arm-2014.05/bin/arm-none-linux-gnueabi-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/chinese_chess.dir/main.cpp.o -MF CMakeFiles/chinese_chess.dir/main.cpp.o.d -o CMakeFiles/chinese_chess.dir/main.cpp.o -c /home/lisai/workspace/chinese_chess/main.cpp
+
+CMakeFiles/chinese_chess.dir/main.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/chinese_chess.dir/main.cpp.i"
+	/usr/local/arm/arm-2014.05/bin/arm-none-linux-gnueabi-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/lisai/workspace/chinese_chess/main.cpp > CMakeFiles/chinese_chess.dir/main.cpp.i
+
+CMakeFiles/chinese_chess.dir/main.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/chinese_chess.dir/main.cpp.s"
+	/usr/local/arm/arm-2014.05/bin/arm-none-linux-gnueabi-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/lisai/workspace/chinese_chess/main.cpp -o CMakeFiles/chinese_chess.dir/main.cpp.s
+
 CMakeFiles/chinese_chess.dir/page/Page.cpp.o: CMakeFiles/chinese_chess.dir/flags.make
 CMakeFiles/chinese_chess.dir/page/Page.cpp.o: /home/lisai/workspace/chinese_chess/page/Page.cpp
 CMakeFiles/chinese_chess.dir/page/Page.cpp.o: CMakeFiles/chinese_chess.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/lisai/workspace/chinese_chess/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/chinese_chess.dir/page/Page.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/lisai/workspace/chinese_chess/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/chinese_chess.dir/page/Page.cpp.o"
 	/usr/local/arm/arm-2014.05/bin/arm-none-linux-gnueabi-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/chinese_chess.dir/page/Page.cpp.o -MF CMakeFiles/chinese_chess.dir/page/Page.cpp.o.d -o CMakeFiles/chinese_chess.dir/page/Page.cpp.o -c /home/lisai/workspace/chinese_chess/page/Page.cpp
 
 CMakeFiles/chinese_chess.dir/page/Page.cpp.i: cmake_force
@@ -170,7 +212,7 @@ CMakeFiles/chinese_chess.dir/page/Page.cpp.s: cmake_force
 CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.o: CMakeFiles/chinese_chess.dir/flags.make
 CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.o: /home/lisai/workspace/chinese_chess/page/ScreenManager.cpp
 CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.o: CMakeFiles/chinese_chess.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/lisai/workspace/chinese_chess/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/lisai/workspace/chinese_chess/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.o"
 	/usr/local/arm/arm-2014.05/bin/arm-none-linux-gnueabi-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.o -MF CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.o.d -o CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.o -c /home/lisai/workspace/chinese_chess/page/ScreenManager.cpp
 
 CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.i: cmake_force
@@ -181,46 +223,19 @@ CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.s"
 	/usr/local/arm/arm-2014.05/bin/arm-none-linux-gnueabi-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/lisai/workspace/chinese_chess/page/ScreenManager.cpp -o CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.s
 
-CMakeFiles/chinese_chess.dir/src/Game.cpp.o: CMakeFiles/chinese_chess.dir/flags.make
-CMakeFiles/chinese_chess.dir/src/Game.cpp.o: /home/lisai/workspace/chinese_chess/src/Game.cpp
-CMakeFiles/chinese_chess.dir/src/Game.cpp.o: CMakeFiles/chinese_chess.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/lisai/workspace/chinese_chess/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/chinese_chess.dir/src/Game.cpp.o"
-	/usr/local/arm/arm-2014.05/bin/arm-none-linux-gnueabi-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/chinese_chess.dir/src/Game.cpp.o -MF CMakeFiles/chinese_chess.dir/src/Game.cpp.o.d -o CMakeFiles/chinese_chess.dir/src/Game.cpp.o -c /home/lisai/workspace/chinese_chess/src/Game.cpp
-
-CMakeFiles/chinese_chess.dir/src/Game.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/chinese_chess.dir/src/Game.cpp.i"
-	/usr/local/arm/arm-2014.05/bin/arm-none-linux-gnueabi-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/lisai/workspace/chinese_chess/src/Game.cpp > CMakeFiles/chinese_chess.dir/src/Game.cpp.i
-
-CMakeFiles/chinese_chess.dir/src/Game.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/chinese_chess.dir/src/Game.cpp.s"
-	/usr/local/arm/arm-2014.05/bin/arm-none-linux-gnueabi-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/lisai/workspace/chinese_chess/src/Game.cpp -o CMakeFiles/chinese_chess.dir/src/Game.cpp.s
-
-CMakeFiles/chinese_chess.dir/src/main.cpp.o: CMakeFiles/chinese_chess.dir/flags.make
-CMakeFiles/chinese_chess.dir/src/main.cpp.o: /home/lisai/workspace/chinese_chess/src/main.cpp
-CMakeFiles/chinese_chess.dir/src/main.cpp.o: CMakeFiles/chinese_chess.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/lisai/workspace/chinese_chess/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/chinese_chess.dir/src/main.cpp.o"
-	/usr/local/arm/arm-2014.05/bin/arm-none-linux-gnueabi-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/chinese_chess.dir/src/main.cpp.o -MF CMakeFiles/chinese_chess.dir/src/main.cpp.o.d -o CMakeFiles/chinese_chess.dir/src/main.cpp.o -c /home/lisai/workspace/chinese_chess/src/main.cpp
-
-CMakeFiles/chinese_chess.dir/src/main.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/chinese_chess.dir/src/main.cpp.i"
-	/usr/local/arm/arm-2014.05/bin/arm-none-linux-gnueabi-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/lisai/workspace/chinese_chess/src/main.cpp > CMakeFiles/chinese_chess.dir/src/main.cpp.i
-
-CMakeFiles/chinese_chess.dir/src/main.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/chinese_chess.dir/src/main.cpp.s"
-	/usr/local/arm/arm-2014.05/bin/arm-none-linux-gnueabi-g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/lisai/workspace/chinese_chess/src/main.cpp -o CMakeFiles/chinese_chess.dir/src/main.cpp.s
-
 # Object files for target chinese_chess
 chinese_chess_OBJECTS = \
 "CMakeFiles/chinese_chess.dir/chess/ChessBoard.cpp.o" \
 "CMakeFiles/chinese_chess.dir/chess/Piece.cpp.o" \
 "CMakeFiles/chinese_chess.dir/event/Event.cpp.o" \
+"CMakeFiles/chinese_chess.dir/game/Game.cpp.o" \
+"CMakeFiles/chinese_chess.dir/game/Rules.cpp.o" \
 "CMakeFiles/chinese_chess.dir/image/ImageBMP.cpp.o" \
 "CMakeFiles/chinese_chess.dir/image/ImagePNG.cpp.o" \
 "CMakeFiles/chinese_chess.dir/log/log.cpp.o" \
+"CMakeFiles/chinese_chess.dir/main.cpp.o" \
 "CMakeFiles/chinese_chess.dir/page/Page.cpp.o" \
-"CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.o" \
-"CMakeFiles/chinese_chess.dir/src/Game.cpp.o" \
-"CMakeFiles/chinese_chess.dir/src/main.cpp.o"
+"CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.o"
 
 # External object files for target chinese_chess
 chinese_chess_EXTERNAL_OBJECTS =
@@ -228,18 +243,19 @@ chinese_chess_EXTERNAL_OBJECTS =
 chinese_chess: CMakeFiles/chinese_chess.dir/chess/ChessBoard.cpp.o
 chinese_chess: CMakeFiles/chinese_chess.dir/chess/Piece.cpp.o
 chinese_chess: CMakeFiles/chinese_chess.dir/event/Event.cpp.o
+chinese_chess: CMakeFiles/chinese_chess.dir/game/Game.cpp.o
+chinese_chess: CMakeFiles/chinese_chess.dir/game/Rules.cpp.o
 chinese_chess: CMakeFiles/chinese_chess.dir/image/ImageBMP.cpp.o
 chinese_chess: CMakeFiles/chinese_chess.dir/image/ImagePNG.cpp.o
 chinese_chess: CMakeFiles/chinese_chess.dir/log/log.cpp.o
+chinese_chess: CMakeFiles/chinese_chess.dir/main.cpp.o
 chinese_chess: CMakeFiles/chinese_chess.dir/page/Page.cpp.o
 chinese_chess: CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.o
-chinese_chess: CMakeFiles/chinese_chess.dir/src/Game.cpp.o
-chinese_chess: CMakeFiles/chinese_chess.dir/src/main.cpp.o
 chinese_chess: CMakeFiles/chinese_chess.dir/build.make
 chinese_chess: /home/lisai/workspace/chinese_chess/image/zlib/lib/libz.so
 chinese_chess: /home/lisai/workspace/chinese_chess/image/libpng/lib/libpng.so
 chinese_chess: CMakeFiles/chinese_chess.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/lisai/workspace/chinese_chess/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Linking CXX executable chinese_chess"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/lisai/workspace/chinese_chess/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Linking CXX executable chinese_chess"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/chinese_chess.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

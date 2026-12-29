@@ -247,6 +247,54 @@ event/Event.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/chinese_chess.dir/build.make CMakeFiles/chinese_chess.dir/event/Event.cpp.s
 .PHONY : event/Event.cpp.s
 
+game/Game.o: game/Game.cpp.o
+.PHONY : game/Game.o
+
+# target to build an object file
+game/Game.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/chinese_chess.dir/build.make CMakeFiles/chinese_chess.dir/game/Game.cpp.o
+.PHONY : game/Game.cpp.o
+
+game/Game.i: game/Game.cpp.i
+.PHONY : game/Game.i
+
+# target to preprocess a source file
+game/Game.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/chinese_chess.dir/build.make CMakeFiles/chinese_chess.dir/game/Game.cpp.i
+.PHONY : game/Game.cpp.i
+
+game/Game.s: game/Game.cpp.s
+.PHONY : game/Game.s
+
+# target to generate assembly for a file
+game/Game.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/chinese_chess.dir/build.make CMakeFiles/chinese_chess.dir/game/Game.cpp.s
+.PHONY : game/Game.cpp.s
+
+game/Rules.o: game/Rules.cpp.o
+.PHONY : game/Rules.o
+
+# target to build an object file
+game/Rules.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/chinese_chess.dir/build.make CMakeFiles/chinese_chess.dir/game/Rules.cpp.o
+.PHONY : game/Rules.cpp.o
+
+game/Rules.i: game/Rules.cpp.i
+.PHONY : game/Rules.i
+
+# target to preprocess a source file
+game/Rules.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/chinese_chess.dir/build.make CMakeFiles/chinese_chess.dir/game/Rules.cpp.i
+.PHONY : game/Rules.cpp.i
+
+game/Rules.s: game/Rules.cpp.s
+.PHONY : game/Rules.s
+
+# target to generate assembly for a file
+game/Rules.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/chinese_chess.dir/build.make CMakeFiles/chinese_chess.dir/game/Rules.cpp.s
+.PHONY : game/Rules.cpp.s
+
 image/ImageBMP.o: image/ImageBMP.cpp.o
 .PHONY : image/ImageBMP.o
 
@@ -319,6 +367,30 @@ log/log.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/chinese_chess.dir/build.make CMakeFiles/chinese_chess.dir/log/log.cpp.s
 .PHONY : log/log.cpp.s
 
+main.o: main.cpp.o
+.PHONY : main.o
+
+# target to build an object file
+main.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/chinese_chess.dir/build.make CMakeFiles/chinese_chess.dir/main.cpp.o
+.PHONY : main.cpp.o
+
+main.i: main.cpp.i
+.PHONY : main.i
+
+# target to preprocess a source file
+main.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/chinese_chess.dir/build.make CMakeFiles/chinese_chess.dir/main.cpp.i
+.PHONY : main.cpp.i
+
+main.s: main.cpp.s
+.PHONY : main.s
+
+# target to generate assembly for a file
+main.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/chinese_chess.dir/build.make CMakeFiles/chinese_chess.dir/main.cpp.s
+.PHONY : main.cpp.s
+
 page/Page.o: page/Page.cpp.o
 .PHONY : page/Page.o
 
@@ -367,54 +439,6 @@ page/ScreenManager.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/chinese_chess.dir/build.make CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.s
 .PHONY : page/ScreenManager.cpp.s
 
-src/Game.o: src/Game.cpp.o
-.PHONY : src/Game.o
-
-# target to build an object file
-src/Game.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/chinese_chess.dir/build.make CMakeFiles/chinese_chess.dir/src/Game.cpp.o
-.PHONY : src/Game.cpp.o
-
-src/Game.i: src/Game.cpp.i
-.PHONY : src/Game.i
-
-# target to preprocess a source file
-src/Game.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/chinese_chess.dir/build.make CMakeFiles/chinese_chess.dir/src/Game.cpp.i
-.PHONY : src/Game.cpp.i
-
-src/Game.s: src/Game.cpp.s
-.PHONY : src/Game.s
-
-# target to generate assembly for a file
-src/Game.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/chinese_chess.dir/build.make CMakeFiles/chinese_chess.dir/src/Game.cpp.s
-.PHONY : src/Game.cpp.s
-
-src/main.o: src/main.cpp.o
-.PHONY : src/main.o
-
-# target to build an object file
-src/main.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/chinese_chess.dir/build.make CMakeFiles/chinese_chess.dir/src/main.cpp.o
-.PHONY : src/main.cpp.o
-
-src/main.i: src/main.cpp.i
-.PHONY : src/main.i
-
-# target to preprocess a source file
-src/main.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/chinese_chess.dir/build.make CMakeFiles/chinese_chess.dir/src/main.cpp.i
-.PHONY : src/main.cpp.i
-
-src/main.s: src/main.cpp.s
-.PHONY : src/main.s
-
-# target to generate assembly for a file
-src/main.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/chinese_chess.dir/build.make CMakeFiles/chinese_chess.dir/src/main.cpp.s
-.PHONY : src/main.cpp.s
-
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -437,6 +461,12 @@ help:
 	@echo "... event/Event.o"
 	@echo "... event/Event.i"
 	@echo "... event/Event.s"
+	@echo "... game/Game.o"
+	@echo "... game/Game.i"
+	@echo "... game/Game.s"
+	@echo "... game/Rules.o"
+	@echo "... game/Rules.i"
+	@echo "... game/Rules.s"
 	@echo "... image/ImageBMP.o"
 	@echo "... image/ImageBMP.i"
 	@echo "... image/ImageBMP.s"
@@ -446,18 +476,15 @@ help:
 	@echo "... log/log.o"
 	@echo "... log/log.i"
 	@echo "... log/log.s"
+	@echo "... main.o"
+	@echo "... main.i"
+	@echo "... main.s"
 	@echo "... page/Page.o"
 	@echo "... page/Page.i"
 	@echo "... page/Page.s"
 	@echo "... page/ScreenManager.o"
 	@echo "... page/ScreenManager.i"
 	@echo "... page/ScreenManager.s"
-	@echo "... src/Game.o"
-	@echo "... src/Game.i"
-	@echo "... src/Game.s"
-	@echo "... src/main.o"
-	@echo "... src/main.i"
-	@echo "... src/main.s"
 .PHONY : help
 
 

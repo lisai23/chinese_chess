@@ -19,10 +19,12 @@ include_directories(${PROJECT_SOURCE_DIR}/chess/)
 include_directories(${PROJECT_SOURCE_DIR}/common/)
 include_directories(${PROJECT_SOURCE_DIR}/page/)
 include_directories(${PROJECT_SOURCE_DIR}/event/)
+include_directories(${PROJECT_SOURCE_DIR}/game/)
 
 # 递归收集 src 目录下所有 .cpp 文件
 file(GLOB_RECURSE MY_SOURCES CONFIGURE_DEPENDS
-    "${CMAKE_CURRENT_SOURCE_DIR}/src/*.cpp"
+    "${CMAKE_CURRENT_SOURCE_DIR}/main.cpp"
+    "${CMAKE_CURRENT_SOURCE_DIR}/game/*.cpp"
     "${CMAKE_CURRENT_SOURCE_DIR}/image/*.cpp"
     "${CMAKE_CURRENT_SOURCE_DIR}/log/*.cpp"
     "${CMAKE_CURRENT_SOURCE_DIR}/chess/*.cpp"

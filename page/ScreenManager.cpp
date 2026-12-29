@@ -42,6 +42,8 @@ bool ScreenManager::Init()
     }
 
     BackPackScreen();
+
+
     // m_screenfd=open("/dev/fb0",O_RDWR);
     // m_basescreen = (uint32_t *)mmap(NULL,800*480*4,PROT_READ|PROT_WRITE,MAP_SHARED,m_screenfd,0);
 
@@ -52,10 +54,6 @@ bool ScreenManager::Init()
 		Debug_log("open touch screen fail");
         return false;
 	}
-    // else
-    // {
-        
-    // }
     
     m_init.store(true);
     return true;
@@ -85,6 +83,51 @@ bool ScreenManager::Start()
 {
     m_thread = std::thread(&ScreenManager::TouchThread,this);
     m_thread.detach();
+    return true;
+}
+
+void ScreenManager::OnClick(st_Pos &pos)
+{
+    for (auto it : m_pageVector)
+    {
+        if (!it->IsOpen())
+        {
+            Debug_log("page not open");
+            continue;
+        }
+        
+        if (it->IsPageClick(pos))
+        {
+            it->OnClick(pos);
+            break;
+        }
+    }
+
+    if (nullptr != m_chessboardpage && m_chessboardpage->IsPageClick(pos))
+    {
+        m_chessboardpage->OnClick(pos);
+    }
+}
+
+bool ScreenManager::OnPageOpen(std::shared_ptr<Page> page)
+{
+    if (nullptr == page)
+    {
+        Debug_log("ScreenManager::OnPageOpen page is nullptr");
+        return false;
+    }
+    
+    //todo: backup screen
+
+    if (PageType::ChessBoardPage == page->GetPageType())
+    {
+        m_chessboardpage = page;
+    }
+    else
+    {
+        m_pageVector.push_back(page);
+    }
+
     return true;
 }
 

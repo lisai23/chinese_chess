@@ -4,7 +4,7 @@
 # compile CXX with /usr/local/arm/arm-2014.05/bin/arm-none-linux-gnueabi-g++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I/home/lisai/workspace/chinese_chess/image/libpng/include -I/home/lisai/workspace/chinese_chess/image/zlib/include -I/home/lisai/workspace/chinese_chess/image -I/home/lisai/workspace/chinese_chess/log -I/home/lisai/workspace/chinese_chess/chess -I/home/lisai/workspace/chinese_chess/common -I/home/lisai/workspace/chinese_chess/page -I/home/lisai/workspace/chinese_chess/event
+CXX_INCLUDES = -I/home/lisai/workspace/chinese_chess/image/libpng/include -I/home/lisai/workspace/chinese_chess/image/zlib/include -I/home/lisai/workspace/chinese_chess/image -I/home/lisai/workspace/chinese_chess/log -I/home/lisai/workspace/chinese_chess/chess -I/home/lisai/workspace/chinese_chess/common -I/home/lisai/workspace/chinese_chess/page -I/home/lisai/workspace/chinese_chess/event -I/home/lisai/workspace/chinese_chess/game
 
 CXX_FLAGS = -std=gnu++11
 

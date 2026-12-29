@@ -157,4 +157,6 @@ CMakeFiles/chinese_chess.dir/chess/Piece.cpp.o: \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/posix2_lim.h \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/xopen_lim.h \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/setjmp.h \
- /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/cstring
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/cstring \
+ /home/lisai/workspace/chinese_chess/game/Rules.h \
+ /home/lisai/workspace/chinese_chess/chess/ChessBase.h

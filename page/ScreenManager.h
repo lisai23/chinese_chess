@@ -8,7 +8,9 @@
 #include <linux/fb.h>
 #include <linux/input.h>
 #include <thread>
+#include <vector>
 #include "Common.h"
+#include "Page.h"
 
 class ScreenManager
 {
@@ -19,6 +21,8 @@ public:
     bool Init();
     bool Deinit();
     bool Start();
+    void OnClick(st_Pos &pos);
+    bool OnPageOpen(std::shared_ptr<Page> page);
 
 private:
     ScreenManager(/* args */);
@@ -29,6 +33,8 @@ private:
     std::atomic<int32_t> m_touchfd{0};
     uint32_t *m_screen = nullptr;
     std::thread m_thread;
+    std::vector<std::shared_ptr<Page>> m_pageVector;
+    std::shared_ptr<Page> m_chessboardpage = nullptr;
 };
 
 #define sScreenManager ScreenManager::Instance()
