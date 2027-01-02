@@ -93,7 +93,7 @@ int32_t Game::Run()
 
 void Game::HandleTouchEvent(st_Pos pos)
 {
-    Debug_log("touch pos x: %d, y: %d", pos.x, pos.y);
+    Debug_log("touch pos x: %lld, y: %lld", pos.x, pos.y);
     //todo: 转换成显示坐标
 
     sScreenManager.OnClick(pos);

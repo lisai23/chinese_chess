@@ -68,9 +68,7 @@ void EventManager::PushEvent(std::shared_ptr<Event> event)
 {
     {
         std::lock_guard<std::mutex> lock(m_mutex);
-        m_mutex.lock();
         m_eventList.push_back(event);
-        m_mutex.unlock();
     }
         
     // notify condition_variable 

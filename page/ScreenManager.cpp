@@ -163,7 +163,7 @@ void ScreenManager::TouchThread()
                 auto e = std::make_shared<Event>();
                 e->SetEventID(EventID::E_TouchEvent);
                 e->SetData(position);
-                // sEventManager.PushEvent(e);
+                sEventManager.PushEvent(e);
 
                 has_x = has_y = false;
             }
