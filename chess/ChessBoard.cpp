@@ -20,9 +20,10 @@ ChessBoard::~ChessBoard()
 
 bool ChessBoard::Init(st_ChessInfo &info)
 {
+    ChessBase::Init(info);
     m_info = info;
-    Debug_log("path: %s, pos: (%d,%d), player: %s, type: %s",info.path.c_str(), 
-    info.pos.x, info.pos.y, PrintPlayerEnumName(info.player).c_str(), info.type.c_str());
+    Debug_log("path: %s, pos: (%lld,%lld), player: %s, type: %s",info.path.c_str(), 
+    info.pos.x, info.pos.y, PrintPlayerEnumName(info.player).data(), PrintChessName(info.id).c_str());
     if (m_init.load())
     {
         Debug_log("ChessBoard has been inited");
@@ -49,6 +50,7 @@ bool ChessBoard::Init(st_ChessInfo &info)
     }
     m_page->RegistOnClickCallback([this](st_Pos pos) {this->OnClick(pos);});
     m_page->SetPageType(PageType::ChessBoardPage);
+    m_chessPointMap.clear();
     
     m_init.store(true);
     return true;
@@ -103,4 +105,28 @@ st_ChessInfo &ChessBoard::getInfo()
 void ChessBoard::OnClick(st_Pos &pos)
 {
     sRules.Step(std::shared_ptr<ChessBase>(this), pos);
+}
+
+void ChessBoard::PutChess(std::shared_ptr<ChessBase> obj, st_Pos &pos)
+{
+    if (nullptr != obj)
+    {
+        st_ChessInfo info = obj->getInfo();
+        if (m_chessPointMap.count(info.pos) > 0 && nullptr != m_chessPointMap[info.pos])
+        {
+            m_chessPointMap[info.pos] = nullptr;
+        }
+        m_chessPointMap[pos] = obj; 
+    }
+}
+
+std::shared_ptr<ChessBase> ChessBoard::GetChessByPoint(st_Pos pos)
+{
+    std::shared_ptr<ChessBase> chess = nullptr;
+    if (m_chessPointMap.count(pos) > 0)
+    {
+        chess = m_chessPointMap[pos];
+    }
+    
+    return chess;
 }

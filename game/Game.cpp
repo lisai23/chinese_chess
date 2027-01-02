@@ -50,11 +50,12 @@ bool Game::Start()
         return false;
     }
     
-    if (!sRules.Start())
-    {
-        Debug_log("Rules Start Failed");
-        return false;
-    }
+    // if (!sRules.Start())
+    // {
+    //     Debug_log("Rules Start Failed");
+    //     return false;
+    // }
+    Debug_log("game not start");
     m_run.store(true);
 
     return true;

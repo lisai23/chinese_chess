@@ -15,20 +15,20 @@ ImagePNG::ImagePNG()
 
 ImagePNG::~ImagePNG()
 {
-    if (nullptr != this->img.rows)
-    {
-        for (int y = 0; y < this->img.height; y++)
-        {
-            if (nullptr != this->img.rows[y])
-            {
-                free(this->img.rows[y]);
-                this->img.rows[y] = nullptr;
-            }
-        }
+    // if (nullptr != this->img.rows)
+    // {
+    //     for (int y = 0; y < this->img.height; y++)
+    //     {
+    //         if (nullptr != this->img.rows[y])
+    //         {
+    //             free(this->img.rows[y]);
+    //             this->img.rows[y] = nullptr;
+    //         }
+    //     }
             
-        free(this->img.rows);
-        this->img.rows = nullptr;
-    }
+    //     free(this->img.rows);
+    //     this->img.rows = nullptr;
+    // }
     Debug_log("Image free success");
 }
 

@@ -7,11 +7,20 @@
 #include <sys/mman.h>
 #include <linux/fb.h>
 #include <png.h>
+#include<signal.h>
 #include "ImagePNG.h"
 #include "Game.h"
 
+void cleanup(int)
+{
+    Debug_log("cleanup");
+    
+    exit(0);
+}
+
 int main(int argc, char *argv[]) {
 
+    signal(SIGINT,cleanup);
     int fbfd = open("/dev/fb0", O_RDWR);
     if (fbfd < 0) { perror("open /dev/fb0"); return 1; }
 

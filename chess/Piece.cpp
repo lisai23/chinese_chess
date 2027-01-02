@@ -21,8 +21,8 @@ Piece::~Piece()
 bool Piece::Init(st_ChessInfo &info)
 {
     m_info = info;
-    Debug_log("path: %s, pos: (%d,%d), player: %s, type: %s",info.path.c_str(), 
-    info.pos.x, info.pos.y, PrintPlayerEnumName(info.player).c_str(), info.type.c_str());
+    Debug_log("path: %s, pos: (%lld,%lld), player: %s, type: %s",info.path.c_str(), 
+    info.pos.x, info.pos.y, PrintPlayerEnumName(info.player).data(), PrintChessName(info.id).c_str());
 
     if (m_init.load())
     {

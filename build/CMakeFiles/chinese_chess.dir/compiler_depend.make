@@ -17,6 +17,8 @@ CMakeFiles/chinese_chess.dir/chess/ChessBoard.cpp.o: /home/lisai/workspace/chine
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/c++config.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/c++locale.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/cpu_defines.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/ctype_base.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/ctype_inline.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/gthr-default.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/gthr.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/os_defines.h \
@@ -28,6 +30,8 @@ CMakeFiles/chinese_chess.dir/chess/ChessBoard.cpp.o: /home/lisai/workspace/chine
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/allocator.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/atomic_base.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/atomic_lockfree_defines.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_ios.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_ios.tcc \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_string.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_string.tcc \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/char_traits.h \
@@ -38,9 +42,16 @@ CMakeFiles/chinese_chess.dir/chess/ChessBoard.cpp.o: /home/lisai/workspace/chine
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/functexcept.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/functional_hash.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/hash_bytes.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/ios_base.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/istream.tcc \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_classes.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_classes.tcc \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_facets.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_facets.tcc \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/localefwd.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/memoryfwd.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/move.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/ostream.tcc \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/ostream_insert.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/postypes.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/ptr_traits.h \
@@ -63,6 +74,8 @@ CMakeFiles/chinese_chess.dir/chess/ChessBoard.cpp.o: /home/lisai/workspace/chine
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_tree.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_uninitialized.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_vector.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/streambuf.tcc \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/streambuf_iterator.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stringfwd.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/unique_ptr.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/uses_allocator.h \
@@ -76,6 +89,7 @@ CMakeFiles/chinese_chess.dir/chess/ChessBoard.cpp.o: /home/lisai/workspace/chine
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/cstring \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ctime \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/cwchar \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/cwctype \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/debug/debug.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/exception \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ext/alloc_traits.h \
@@ -87,11 +101,16 @@ CMakeFiles/chinese_chess.dir/chess/ChessBoard.cpp.o: /home/lisai/workspace/chine
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ext/type_traits.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/functional \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/initializer_list \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ios \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/iosfwd \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/iostream \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/istream \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/map \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/memory \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/new \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ostream \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/stdexcept \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/streambuf \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/string \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/tuple \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/type_traits \
@@ -154,6 +173,7 @@ CMakeFiles/chinese_chess.dir/chess/ChessBoard.cpp.o: /home/lisai/workspace/chine
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/sys/types.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/time.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/wchar.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/wctype.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/xlocale.h \
   /usr/local/arm/arm-2014.05/lib/gcc/arm-none-linux-gnueabi/4.8.3/include-fixed/limits.h \
   /usr/local/arm/arm-2014.05/lib/gcc/arm-none-linux-gnueabi/4.8.3/include-fixed/syslimits.h \
@@ -178,6 +198,8 @@ CMakeFiles/chinese_chess.dir/chess/Piece.cpp.o: /home/lisai/workspace/chinese_ch
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/c++config.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/c++locale.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/cpu_defines.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/ctype_base.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/ctype_inline.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/gthr-default.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/gthr.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/os_defines.h \
@@ -189,6 +211,8 @@ CMakeFiles/chinese_chess.dir/chess/Piece.cpp.o: /home/lisai/workspace/chinese_ch
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/allocator.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/atomic_base.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/atomic_lockfree_defines.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_ios.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_ios.tcc \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_string.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_string.tcc \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/char_traits.h \
@@ -199,9 +223,16 @@ CMakeFiles/chinese_chess.dir/chess/Piece.cpp.o: /home/lisai/workspace/chinese_ch
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/functexcept.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/functional_hash.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/hash_bytes.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/ios_base.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/istream.tcc \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_classes.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_classes.tcc \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_facets.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_facets.tcc \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/localefwd.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/memoryfwd.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/move.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/ostream.tcc \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/ostream_insert.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/postypes.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/ptr_traits.h \
@@ -224,6 +255,8 @@ CMakeFiles/chinese_chess.dir/chess/Piece.cpp.o: /home/lisai/workspace/chinese_ch
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_tree.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_uninitialized.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_vector.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/streambuf.tcc \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/streambuf_iterator.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stringfwd.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/unique_ptr.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/uses_allocator.h \
@@ -237,6 +270,7 @@ CMakeFiles/chinese_chess.dir/chess/Piece.cpp.o: /home/lisai/workspace/chinese_ch
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/cstring \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ctime \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/cwchar \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/cwctype \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/debug/debug.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/exception \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ext/alloc_traits.h \
@@ -248,11 +282,16 @@ CMakeFiles/chinese_chess.dir/chess/Piece.cpp.o: /home/lisai/workspace/chinese_ch
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ext/type_traits.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/functional \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/initializer_list \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ios \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/iosfwd \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/iostream \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/istream \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/map \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/memory \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/new \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ostream \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/stdexcept \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/streambuf \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/string \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/tuple \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/type_traits \
@@ -315,6 +354,7 @@ CMakeFiles/chinese_chess.dir/chess/Piece.cpp.o: /home/lisai/workspace/chinese_ch
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/sys/types.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/time.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/wchar.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/wctype.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/xlocale.h \
   /usr/local/arm/arm-2014.05/lib/gcc/arm-none-linux-gnueabi/4.8.3/include-fixed/limits.h \
   /usr/local/arm/arm-2014.05/lib/gcc/arm-none-linux-gnueabi/4.8.3/include-fixed/syslimits.h \
@@ -492,6 +532,8 @@ CMakeFiles/chinese_chess.dir/game/Game.cpp.o: /home/lisai/workspace/chinese_ches
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/c++config.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/c++locale.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/cpu_defines.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/ctype_base.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/ctype_inline.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/error_constants.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/gthr-default.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/gthr.h \
@@ -504,6 +546,8 @@ CMakeFiles/chinese_chess.dir/game/Game.cpp.o: /home/lisai/workspace/chinese_ches
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/allocator.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/atomic_base.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/atomic_lockfree_defines.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_ios.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_ios.tcc \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_string.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_string.tcc \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/char_traits.h \
@@ -514,10 +558,17 @@ CMakeFiles/chinese_chess.dir/game/Game.cpp.o: /home/lisai/workspace/chinese_ches
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/functexcept.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/functional_hash.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/hash_bytes.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/ios_base.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/istream.tcc \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/list.tcc \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_classes.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_classes.tcc \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_facets.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_facets.tcc \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/localefwd.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/memoryfwd.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/move.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/ostream.tcc \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/ostream_insert.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/postypes.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/ptr_traits.h \
@@ -541,6 +592,8 @@ CMakeFiles/chinese_chess.dir/game/Game.cpp.o: /home/lisai/workspace/chinese_ches
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_tree.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_uninitialized.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_vector.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/streambuf.tcc \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/streambuf_iterator.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stringfwd.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/unique_ptr.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/uses_allocator.h \
@@ -556,6 +609,7 @@ CMakeFiles/chinese_chess.dir/game/Game.cpp.o: /home/lisai/workspace/chinese_ches
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/cstring \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ctime \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/cwchar \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/cwctype \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/debug/debug.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/exception \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ext/alloc_traits.h \
@@ -567,15 +621,20 @@ CMakeFiles/chinese_chess.dir/game/Game.cpp.o: /home/lisai/workspace/chinese_ches
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ext/type_traits.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/functional \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/initializer_list \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ios \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/iosfwd \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/iostream \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/istream \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/limits \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/list \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/map \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/memory \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/mutex \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/new \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ostream \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ratio \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/stdexcept \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/streambuf \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/string \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/system_error \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/thread \
@@ -675,6 +734,7 @@ CMakeFiles/chinese_chess.dir/game/Game.cpp.o: /home/lisai/workspace/chinese_ches
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/time.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/unistd.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/wchar.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/wctype.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/xlocale.h \
   /usr/local/arm/arm-2014.05/lib/gcc/arm-none-linux-gnueabi/4.8.3/include-fixed/limits.h \
   /usr/local/arm/arm-2014.05/lib/gcc/arm-none-linux-gnueabi/4.8.3/include-fixed/syslimits.h \
@@ -700,6 +760,8 @@ CMakeFiles/chinese_chess.dir/game/Rules.cpp.o: /home/lisai/workspace/chinese_che
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/c++config.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/c++locale.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/cpu_defines.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/ctype_base.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/ctype_inline.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/gthr-default.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/gthr.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/os_defines.h \
@@ -711,6 +773,8 @@ CMakeFiles/chinese_chess.dir/game/Rules.cpp.o: /home/lisai/workspace/chinese_che
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/allocator.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/atomic_base.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/atomic_lockfree_defines.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_ios.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_ios.tcc \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_string.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_string.tcc \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/char_traits.h \
@@ -721,9 +785,16 @@ CMakeFiles/chinese_chess.dir/game/Rules.cpp.o: /home/lisai/workspace/chinese_che
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/functexcept.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/functional_hash.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/hash_bytes.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/ios_base.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/istream.tcc \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_classes.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_classes.tcc \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_facets.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_facets.tcc \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/localefwd.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/memoryfwd.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/move.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/ostream.tcc \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/ostream_insert.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/postypes.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/ptr_traits.h \
@@ -746,6 +817,8 @@ CMakeFiles/chinese_chess.dir/game/Rules.cpp.o: /home/lisai/workspace/chinese_che
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_tree.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_uninitialized.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_vector.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/streambuf.tcc \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/streambuf_iterator.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stringfwd.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/unique_ptr.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/uses_allocator.h \
@@ -759,6 +832,7 @@ CMakeFiles/chinese_chess.dir/game/Rules.cpp.o: /home/lisai/workspace/chinese_che
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/cstring \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ctime \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/cwchar \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/cwctype \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/debug/debug.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/exception \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ext/alloc_traits.h \
@@ -770,11 +844,16 @@ CMakeFiles/chinese_chess.dir/game/Rules.cpp.o: /home/lisai/workspace/chinese_che
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ext/type_traits.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/functional \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/initializer_list \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ios \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/iosfwd \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/iostream \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/istream \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/map \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/memory \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/new \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ostream \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/stdexcept \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/streambuf \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/string \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/tuple \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/type_traits \
@@ -837,6 +916,7 @@ CMakeFiles/chinese_chess.dir/game/Rules.cpp.o: /home/lisai/workspace/chinese_che
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/sys/types.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/time.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/wchar.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/wctype.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/xlocale.h \
   /usr/local/arm/arm-2014.05/lib/gcc/arm-none-linux-gnueabi/4.8.3/include-fixed/limits.h \
   /usr/local/arm/arm-2014.05/lib/gcc/arm-none-linux-gnueabi/4.8.3/include-fixed/syslimits.h \
@@ -1297,6 +1377,8 @@ CMakeFiles/chinese_chess.dir/main.cpp.o: /home/lisai/workspace/chinese_chess/mai
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/c++config.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/c++locale.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/cpu_defines.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/ctype_base.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/ctype_inline.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/gthr-default.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/gthr.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/os_defines.h \
@@ -1308,6 +1390,8 @@ CMakeFiles/chinese_chess.dir/main.cpp.o: /home/lisai/workspace/chinese_chess/mai
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/allocator.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/atomic_base.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/atomic_lockfree_defines.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_ios.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_ios.tcc \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_string.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_string.tcc \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/char_traits.h \
@@ -1318,9 +1402,16 @@ CMakeFiles/chinese_chess.dir/main.cpp.o: /home/lisai/workspace/chinese_chess/mai
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/functexcept.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/functional_hash.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/hash_bytes.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/ios_base.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/istream.tcc \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_classes.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_classes.tcc \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_facets.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_facets.tcc \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/localefwd.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/memoryfwd.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/move.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/ostream.tcc \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/ostream_insert.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/postypes.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/ptr_traits.h \
@@ -1343,6 +1434,8 @@ CMakeFiles/chinese_chess.dir/main.cpp.o: /home/lisai/workspace/chinese_chess/mai
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_tree.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_uninitialized.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_vector.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/streambuf.tcc \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/streambuf_iterator.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stringfwd.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/unique_ptr.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/uses_allocator.h \
@@ -1356,6 +1449,7 @@ CMakeFiles/chinese_chess.dir/main.cpp.o: /home/lisai/workspace/chinese_chess/mai
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/cstring \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ctime \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/cwchar \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/cwctype \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/debug/debug.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/exception \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ext/alloc_traits.h \
@@ -1367,11 +1461,16 @@ CMakeFiles/chinese_chess.dir/main.cpp.o: /home/lisai/workspace/chinese_chess/mai
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ext/type_traits.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/functional \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/initializer_list \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ios \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/iosfwd \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/iostream \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/istream \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/map \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/memory \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/new \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ostream \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/stdexcept \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/streambuf \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/string \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/tuple \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/type_traits \
@@ -1392,6 +1491,7 @@ CMakeFiles/chinese_chess.dir/main.cpp.o: /home/lisai/workspace/chinese_chess/mai
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/asm/ioctl.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/asm/ioctls.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/asm/posix_types.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/asm/sigcontext.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/asm/types.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/byteswap-16.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/byteswap.h \
@@ -1415,7 +1515,13 @@ CMakeFiles/chinese_chess.dir/main.cpp.o: /home/lisai/workspace/chinese_chess/mai
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/sched.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/select.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/setjmp.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/sigaction.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/sigcontext.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/siginfo.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/signum.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/sigset.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/sigstack.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/sigthread.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/stat.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/stdio_lim.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/stdlib-float.h \
@@ -1452,6 +1558,7 @@ CMakeFiles/chinese_chess.dir/main.cpp.o: /home/lisai/workspace/chinese_chess/mai
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/pthread.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/sched.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/setjmp.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/signal.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/stdc-predef.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/stdint.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/stdio.h \
@@ -1464,9 +1571,11 @@ CMakeFiles/chinese_chess.dir/main.cpp.o: /home/lisai/workspace/chinese_chess/mai
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/sys/sysmacros.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/sys/ttydefaults.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/sys/types.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/sys/ucontext.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/time.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/unistd.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/wchar.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/wctype.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/xlocale.h \
   /usr/local/arm/arm-2014.05/lib/gcc/arm-none-linux-gnueabi/4.8.3/include-fixed/limits.h \
   /usr/local/arm/arm-2014.05/lib/gcc/arm-none-linux-gnueabi/4.8.3/include-fixed/syslimits.h \
@@ -1491,6 +1600,8 @@ CMakeFiles/chinese_chess.dir/page/Page.cpp.o: /home/lisai/workspace/chinese_ches
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/c++config.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/c++locale.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/cpu_defines.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/ctype_base.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/ctype_inline.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/gthr-default.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/gthr.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/os_defines.h \
@@ -1502,6 +1613,8 @@ CMakeFiles/chinese_chess.dir/page/Page.cpp.o: /home/lisai/workspace/chinese_ches
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/allocator.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/atomic_base.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/atomic_lockfree_defines.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_ios.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_ios.tcc \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_string.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_string.tcc \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/char_traits.h \
@@ -1512,9 +1625,16 @@ CMakeFiles/chinese_chess.dir/page/Page.cpp.o: /home/lisai/workspace/chinese_ches
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/functexcept.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/functional_hash.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/hash_bytes.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/ios_base.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/istream.tcc \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_classes.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_classes.tcc \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_facets.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_facets.tcc \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/localefwd.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/memoryfwd.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/move.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/ostream.tcc \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/ostream_insert.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/postypes.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/ptr_traits.h \
@@ -1537,6 +1657,8 @@ CMakeFiles/chinese_chess.dir/page/Page.cpp.o: /home/lisai/workspace/chinese_ches
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_tree.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_uninitialized.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_vector.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/streambuf.tcc \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/streambuf_iterator.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stringfwd.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/unique_ptr.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/uses_allocator.h \
@@ -1551,6 +1673,7 @@ CMakeFiles/chinese_chess.dir/page/Page.cpp.o: /home/lisai/workspace/chinese_ches
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/cstring \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ctime \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/cwchar \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/cwctype \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/debug/debug.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/exception \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ext/alloc_traits.h \
@@ -1562,13 +1685,18 @@ CMakeFiles/chinese_chess.dir/page/Page.cpp.o: /home/lisai/workspace/chinese_ches
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ext/type_traits.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/functional \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/initializer_list \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ios \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/iosfwd \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/iostream \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/istream \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/limits \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/map \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/memory \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/new \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ostream \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ratio \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/stdexcept \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/streambuf \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/string \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/thread \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/tuple \
@@ -1667,6 +1795,7 @@ CMakeFiles/chinese_chess.dir/page/Page.cpp.o: /home/lisai/workspace/chinese_ches
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/time.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/unistd.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/wchar.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/wctype.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/xlocale.h \
   /usr/local/arm/arm-2014.05/lib/gcc/arm-none-linux-gnueabi/4.8.3/include-fixed/limits.h \
   /usr/local/arm/arm-2014.05/lib/gcc/arm-none-linux-gnueabi/4.8.3/include-fixed/syslimits.h \
@@ -1691,6 +1820,8 @@ CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.o: /home/lisai/workspace/chi
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/c++config.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/c++locale.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/cpu_defines.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/ctype_base.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/ctype_inline.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/error_constants.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/gthr-default.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/gthr.h \
@@ -1703,6 +1834,8 @@ CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.o: /home/lisai/workspace/chi
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/allocator.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/atomic_base.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/atomic_lockfree_defines.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_ios.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_ios.tcc \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_string.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_string.tcc \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/char_traits.h \
@@ -1713,10 +1846,17 @@ CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.o: /home/lisai/workspace/chi
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/functexcept.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/functional_hash.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/hash_bytes.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/ios_base.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/istream.tcc \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/list.tcc \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_classes.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_classes.tcc \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_facets.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_facets.tcc \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/localefwd.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/memoryfwd.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/move.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/ostream.tcc \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/ostream_insert.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/postypes.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/ptr_traits.h \
@@ -1740,6 +1880,8 @@ CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.o: /home/lisai/workspace/chi
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_tree.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_uninitialized.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_vector.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/streambuf.tcc \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/streambuf_iterator.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stringfwd.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/unique_ptr.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/uses_allocator.h \
@@ -1755,6 +1897,7 @@ CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.o: /home/lisai/workspace/chi
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/cstring \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ctime \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/cwchar \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/cwctype \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/debug/debug.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/exception \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ext/alloc_traits.h \
@@ -1766,15 +1909,20 @@ CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.o: /home/lisai/workspace/chi
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ext/type_traits.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/functional \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/initializer_list \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ios \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/iosfwd \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/iostream \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/istream \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/limits \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/list \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/map \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/memory \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/mutex \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/new \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ostream \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ratio \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/stdexcept \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/streambuf \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/string \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/system_error \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/thread \
@@ -1874,6 +2022,7 @@ CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.o: /home/lisai/workspace/chi
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/time.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/unistd.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/wchar.h \
+  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/wctype.h \
   /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/xlocale.h \
   /usr/local/arm/arm-2014.05/lib/gcc/arm-none-linux-gnueabi/4.8.3/include-fixed/limits.h \
   /usr/local/arm/arm-2014.05/lib/gcc/arm-none-linux-gnueabi/4.8.3/include-fixed/syslimits.h \
@@ -1884,6 +2033,10 @@ CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.o: /home/lisai/workspace/chi
 
 
 /home/lisai/workspace/chinese_chess/page/Page.cpp:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/sigstack.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/sigcontext.h:
 
 /home/lisai/workspace/chinese_chess/main.cpp:
 
@@ -1923,17 +2076,17 @@ CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.o: /home/lisai/workspace/chi
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/asm/ioctl.h:
 
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/siginfo.h:
+
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/asm-generic/posix_types.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/asm/sigcontext.h:
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/asm-generic/ioctls.h:
 
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/sigaction.h:
+
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/asm-generic/int-ll64.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/sys/stat.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/sys/ioctl.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/thread:
 
 /home/lisai/workspace/chinese_chess/page/ScreenManager.h:
 
@@ -1977,8 +2130,6 @@ CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.o: /home/lisai/workspace/chi
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/sys/sysmacros.h:
 
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/sys/cdefs.h:
-
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/string.h:
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/stdint.h:
@@ -1993,7 +2144,7 @@ CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.o: /home/lisai/workspace/chi
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/limits.h:
 
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/libio.h:
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/signum.h:
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/mman-linux.h:
 
@@ -2009,41 +2160,39 @@ CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.o: /home/lisai/workspace/chi
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/ctype.h:
 
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/xopen_lim.h:
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/wordsize.h:
 
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_tempbuf.h:
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/ioctl-types.h:
 
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/concept_check.h:
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/wchar.h:
 
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/cpp_type_traits.h:
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/typesizes.h:
 
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/posix2_lim.h:
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/stdio.h:
 
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_raw_storage_iter.h:
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/types.h:
 
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/iosfwd:
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/timex.h:
 
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_multimap.h:
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/fcntl-linux.h:
 
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/condition_variable:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_iterator_base_funcs.h:
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/time.h:
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/stdlib-float.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_construct.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/locale.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_bvector.h:
-
-/usr/local/arm/arm-2014.05/lib/gcc/arm-none-linux-gnueabi/4.8.3/include/stddef.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_iterator.h:
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/errno.h:
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/stdio_lim.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/sigset.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/sched.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/predefs.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/posix2_lim.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_bvector.h:
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/asm-generic/bitsperlong.h:
 
@@ -2053,15 +2202,23 @@ CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.o: /home/lisai/workspace/chi
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ext/new_allocator.h:
 
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/memoryfwd.h:
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/sys/stat.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/sys/ioctl.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/thread:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/ostream.tcc:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/chrono:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/asm/errno.h:
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/stdc-predef.h:
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/sched.h:
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/ostream_insert.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/hash_bytes.h:
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/linux/ioctl.h:
 
@@ -2073,11 +2230,15 @@ CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.o: /home/lisai/workspace/chi
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/cpu_defines.h:
 
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_map.h:
+/usr/local/arm/arm-2014.05/lib/gcc/arm-none-linux-gnueabi/4.8.3/include-fixed/limits.h:
 
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ctime:
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/setjmp.h:
 
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ext/atomicity.h:
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/cwchar:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/waitstatus.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/exception_defines.h:
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/new:
 
@@ -2085,71 +2246,41 @@ CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.o: /home/lisai/workspace/chi
 
 /home/lisai/workspace/chinese_chess/game/Rules.h:
 
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/concept_check.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/cpp_type_traits.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/xopen_lim.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_tempbuf.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/localefwd.h:
+
+/home/lisai/workspace/chinese_chess/image/ImagePNG.cpp:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_string.tcc:
+
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/sys/ttydefaults.h:
 
 /home/lisai/workspace/chinese_chess/log/log.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/environments.h:
-
-/home/lisai/workspace/chinese_chess/game/Game.cpp:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/memory:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/char_traits.h:
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/atomic:
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/c++locale.h:
 
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/memoryfwd.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/istream.tcc:
+
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_pair.h:
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/cstdlib:
 
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/ioctl-types.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/wchar.h:
-
 /home/lisai/workspace/chinese_chess/chess/ChessBoard.cpp:
 
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/atomic_word.h:
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_construct.h:
 
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/stdio.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/types.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/alloc_traits.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/mutex:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/stdlib.h:
-
-/home/lisai/workspace/chinese_chess/image/libpng/include/pngconf.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/gthr-default.h:
-
-/home/lisai/workspace/chinese_chess/game/Rules.cpp:
-
-/home/lisai/workspace/chinese_chess/image/libpng/include/png.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/functexcept.h:
-
-/home/lisai/workspace/chinese_chess/common/Common.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/os_defines.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/posix_opt.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/vector.tcc:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ext/string_conversions.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/c++config.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/cxxabi_forced.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/fcntl-linux.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/time.h:
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_facets.h:
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/system_error:
 
@@ -2157,27 +2288,95 @@ CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.o: /home/lisai/workspace/chi
 
 /home/lisai/workspace/chinese_chess/page/Page.h:
 
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/sys/cdefs.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/streambuf_iterator.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/atomic_word.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/alloc_traits.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/sys/mman.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/pthreadtypes.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ios:
+
+/usr/local/arm/arm-2014.05/lib/gcc/arm-none-linux-gnueabi/4.8.3/include/stddef.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_iterator.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_ios.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/mutex:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/stdlib.h:
+
+/home/lisai/workspace/chinese_chess/image/libpng/include/pngconf.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/hash_bytes.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_facets.tcc:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/gthr-default.h:
+
+/usr/local/arm/arm-2014.05/lib/gcc/arm-none-linux-gnueabi/4.8.3/include/stdint.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/sys_errlist.h:
+
+/home/lisai/workspace/chinese_chess/chess/ChessBase.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_classes.tcc:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/ios_base.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/cctype:
+
+/home/lisai/workspace/chinese_chess/game/Rules.cpp:
+
+/home/lisai/workspace/chinese_chess/image/libpng/include/png.h:
+
+/home/lisai/workspace/chinese_chess/image/ImageBase.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stringfwd.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/shared_ptr.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/functexcept.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/wctype.h:
+
+/home/lisai/workspace/chinese_chess/common/Common.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/os_defines.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/streambuf.tcc:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/posix_opt.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/vector.tcc:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ext/string_conversions.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/backward/auto_ptr.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/libio.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_classes.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/ctype_inline.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/cxxabi_forced.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/array:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/gthr.h:
+
 /home/lisai/workspace/chinese_chess/chess/Piece.cpp:
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_vector.h:
 
-/usr/local/arm/arm-2014.05/lib/gcc/arm-none-linux-gnueabi/4.8.3/include/stdint.h:
-
-/home/lisai/workspace/chinese_chess/chess/ChessBase.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/sys_errlist.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/gthr.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/array:
-
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/c++allocator.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/backward/auto_ptr.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/range_access.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ext/alloc_traits.h:
 
 /usr/local/arm/arm-2014.05/lib/gcc/arm-none-linux-gnueabi/4.8.3/include-fixed/syslimits.h:
 
@@ -2187,9 +2386,55 @@ CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.o: /home/lisai/workspace/chi
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/exception:
 
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_function.h:
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/atomic_base.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/atomic_lockfree_defines.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/sys/ucontext.h:
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/allocator.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_function.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/environments.h:
+
+/home/lisai/workspace/chinese_chess/game/Game.cpp:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/char_traits.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/memory:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/condition_variable:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_iterator_base_funcs.h:
+
+/home/lisai/workspace/chinese_chess/page/ScreenManager.cpp:
+
+/home/lisai/workspace/chinese_chess/game/Game.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/linux/limits.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/posix1_lim.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/asm-generic/errno.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_iterator_base_types.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/locale.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_map.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ctime:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ext/atomicity.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_multimap.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_raw_storage_iter.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_ios.tcc:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/iosfwd:
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/linux/posix_types.h:
 
@@ -2197,37 +2442,19 @@ CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.o: /home/lisai/workspace/chi
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_relops.h:
 
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/atomic_base.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/atomic_lockfree_defines.h:
-
-/home/lisai/workspace/chinese_chess/image/ImageBase.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/localefwd.h:
-
-/home/lisai/workspace/chinese_chess/image/ImagePNG.cpp:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_string.tcc:
-
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_tree.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/ctype_base.h:
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_uninitialized.h:
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/debug/debug.h:
 
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/shared_ptr.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stringfwd.h:
-
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/unique_ptr.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/cctype:
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/cstdint:
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/cerrno:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/typesizes.h:
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/clocale:
 
@@ -2237,6 +2464,8 @@ CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.o: /home/lisai/workspace/chi
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ext/concurrence.h:
 
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/cwctype:
+
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ext/numeric_traits.h:
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/backward/binders.h:
@@ -2245,11 +2474,27 @@ CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.o: /home/lisai/workspace/chi
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/functional:
 
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/range_access.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ext/alloc_traits.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/streambuf:
+
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/initializer_list:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/iostream:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/istream:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/sigthread.h:
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/select.h:
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/map:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/c++config.h:
+
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ostream:
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/utility:
 
@@ -2267,13 +2512,15 @@ CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.o: /home/lisai/workspace/chi
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/vector:
 
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/signal.h:
+
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/_G_config.h:
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/alloca.h:
 
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/chrono:
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/waitflags.h:
 
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/asm/errno.h:
+/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/asm-generic/errno-base.h:
 
 /home/lisai/workspace/chinese_chess/image/ImageBMP.cpp:
 
@@ -2294,43 +2541,3 @@ CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.o: /home/lisai/workspace/chi
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/sys/select.h:
 
 /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/local_lim.h:
-
-/home/lisai/workspace/chinese_chess/page/ScreenManager.cpp:
-
-/home/lisai/workspace/chinese_chess/game/Game.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/linux/limits.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_iterator_base_types.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/asm-generic/errno.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/posix1_lim.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/exception_defines.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/waitstatus.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/predefs.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/sigset.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/sys/mman.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/pthreadtypes.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/sched.h:
-
-/usr/local/arm/arm-2014.05/lib/gcc/arm-none-linux-gnueabi/4.8.3/include-fixed/limits.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/cwchar:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/setjmp.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/timex.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/asm-generic/errno-base.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/waitflags.h:
-
-/usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/wordsize.h:

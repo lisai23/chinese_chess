@@ -83,6 +83,15 @@ CMakeFiles/chinese_chess.dir/main.cpp.o: \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/setjmp.h \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/setjmp.h \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/timex.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/signal.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/signum.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/siginfo.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/sigaction.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/sigcontext.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/asm/sigcontext.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/sigstack.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/sys/ucontext.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/sigthread.h \
  /home/lisai/workspace/chinese_chess/image/ImagePNG.h \
  /home/lisai/workspace/chinese_chess/image/ImageBase.h \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/string \
@@ -191,5 +200,25 @@ CMakeFiles/chinese_chess.dir/main.cpp.o: \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/shared_ptr.h \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/shared_ptr_base.h \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/backward/auto_ptr.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/iostream \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ostream \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ios \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/ios_base.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_classes.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_classes.tcc \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/streambuf \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/streambuf.tcc \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_ios.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_facets.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/cwctype \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/wctype.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/ctype_base.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/streambuf_iterator.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/ctype_inline.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_facets.tcc \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_ios.tcc \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/ostream.tcc \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/istream \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/istream.tcc \
  /home/lisai/workspace/chinese_chess/page/Page.h \
  /home/lisai/workspace/chinese_chess/image/ImageBase.h

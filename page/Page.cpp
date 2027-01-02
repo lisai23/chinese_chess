@@ -70,7 +70,7 @@ bool Page::Init(std::string &path)
         Debug_log("Page::Init image load failed");
         return false;
     }
-    
+    Debug_log("Page::Init image success");
     
     m_init.store(true);
     return true;

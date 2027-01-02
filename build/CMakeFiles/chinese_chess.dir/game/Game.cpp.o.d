@@ -136,12 +136,32 @@ CMakeFiles/chinese_chess.dir/game/Game.cpp.o: \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/shared_ptr.h \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/shared_ptr_base.h \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/backward/auto_ptr.h \
- /home/lisai/workspace/chinese_chess/log/log.h \
- /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/string.h \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/vector \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_vector.h \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_bvector.h \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/vector.tcc \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/iostream \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ostream \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ios \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/ios_base.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_classes.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_classes.tcc \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/streambuf \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/streambuf.tcc \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_ios.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_facets.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/cwctype \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/wctype.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/ctype_base.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/streambuf_iterator.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/ctype_inline.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_facets.tcc \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_ios.tcc \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/ostream.tcc \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/istream \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/istream.tcc \
+ /home/lisai/workspace/chinese_chess/log/log.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/string.h \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ctime \
  /home/lisai/workspace/chinese_chess/page/Page.h \
  /home/lisai/workspace/chinese_chess/image/ImageBase.h \

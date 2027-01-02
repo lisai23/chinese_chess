@@ -179,6 +179,28 @@ CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.o: \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/atomic \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/atomic_base.h \
  /usr/local/arm/arm-2014.05/lib/gcc/arm-none-linux-gnueabi/4.8.3/include/stdbool.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/iostream \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ostream \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/ios \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/ios_base.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_classes.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_classes.tcc \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/streambuf \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/streambuf.tcc \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_ios.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_facets.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/cwctype \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/wctype.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/ctype_base.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/streambuf_iterator.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/arm-none-linux-gnueabi/bits/ctype_inline.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/locale_facets.tcc \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/basic_ios.tcc \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/ostream.tcc \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/istream \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/istream.tcc \
+ /home/lisai/workspace/chinese_chess/log/log.h \
+ /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/string.h \
  /home/lisai/workspace/chinese_chess/page/Page.h \
  /home/lisai/workspace/chinese_chess/image/ImageBase.h \
  /home/lisai/workspace/chinese_chess/image/libpng/include/png.h \
@@ -194,8 +216,6 @@ CMakeFiles/chinese_chess.dir/page/ScreenManager.cpp.o: \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/bits/xopen_lim.h \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/setjmp.h \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/cstring \
- /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/libc/usr/include/string.h \
- /home/lisai/workspace/chinese_chess/log/log.h \
  /home/lisai/workspace/chinese_chess/event/Event.h \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/list \
  /usr/local/arm/arm-2014.05/arm-none-linux-gnueabi/include/c++/4.8.3/bits/stl_list.h \

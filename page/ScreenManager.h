@@ -12,6 +12,9 @@
 #include "Common.h"
 #include "Page.h"
 
+#define SCREEN_MAX_X 		1024
+#define SCREEN_MAX_Y 		600
+
 class ScreenManager
 {
 public:

@@ -48,12 +48,16 @@ bool ScreenManager::Init()
     // m_basescreen = (uint32_t *)mmap(NULL,800*480*4,PROT_READ|PROT_WRITE,MAP_SHARED,m_screenfd,0);
 
     //打开触摸屏
-    m_touchfd.store(open("/dev/input/event0",O_RDWR));
+    m_touchfd.store(open("/dev/input/event4",O_RDWR));
 	if(m_touchfd.load() < 0)
 	{
 		Debug_log("open touch screen fail");
         return false;
 	}
+    else
+    {
+        Debug_log("open touch screen success: %d", m_touchfd.load());
+    }
     
     m_init.store(true);
     return true;
@@ -66,12 +70,12 @@ bool ScreenManager::Deinit()
     {
         if (close(m_touchfd.load()) < 0)
         {
-            Debug_log("close touch screen fail");
+            Debug_log("close touch screen fail111");
             return false;
         }
         else
         {
-            Debug_log("close touch screen success");
+            Debug_log("close touch screen success: %d", m_touchfd.load());
         }
         
     }
@@ -133,38 +137,36 @@ bool ScreenManager::OnPageOpen(std::shared_ptr<Page> page)
 
 void ScreenManager::TouchThread()
 {
-    struct input_event xy;
-    Event e;
-    
+    Debug_log("touch screen thread start");
+    struct input_event ev;
+    int raw_x = 0, raw_y = 0;
+    bool has_x = false, has_y = false;
+
     while (true)
     {
-        st_Pos position;
-        //防抖
-        usleep(80000);
-        //读取触摸屏数据
-        read(m_touchfd,&xy,sizeof(xy));
-        if(xy.type == EV_ABS)  //如果事件类型为触摸屏
-        {   
-            if (xy.code == ABS_X )//获取x轴坐标
-            {
-                position.x = xy.value;
+        ssize_t n = read(m_touchfd, &ev, sizeof(ev));
+        if (n != sizeof(ev)) continue;
+        // Debug_log("ev.type: %d, ev.code: %d, ev.value: %d", ev.type, ev.code, ev.value);
+
+        if (ev.type == EV_ABS) {
+            if (ev.code == ABS_X) { raw_x = ev.value; has_x = true; }
+            else if (ev.code == ABS_Y) { raw_y = ev.value; has_y = true; }
+            // Debug_log("raw_x: %d, raw_y: %d", raw_x, raw_y);
+        }
+        else if (ev.type == EV_SYN && ev.code == SYN_REPORT) {
+            if (has_x && has_y) {
+                st_Pos position;
+                // 按实际量程映射到屏幕分辨率
+                position.x = raw_x * 800 / SCREEN_MAX_X;
+                position.y = raw_y * 480 / SCREEN_MAX_Y;
+                Debug_log("touch screen x: %lld, y: %lld", position.x, position.y);
+                auto e = std::make_shared<Event>();
+                e->SetEventID(EventID::E_TouchEvent);
+                e->SetData(position);
+                // sEventManager.PushEvent(e);
+
+                has_x = has_y = false;
             }
         }
-
-        read(m_touchfd,&xy,sizeof(xy));
-        if(xy.type == EV_ABS)  //如果事件类型为触摸屏
-        {   
-            if (xy.code == ABS_Y )//获取x轴坐标
-            {
-                position.y = xy.value;
-            }
-        }
-
-        Debug_log("touch x: %d, y: %d", position.x, position.y);
-        e.SetEventID(EventID::E_TouchEvent);
-        e.SetData(position);
-        sEventManager.PushEvent(std::shared_ptr<Event>(&e));
-
-        //sleep(2);
     }
 }
